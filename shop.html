@@ -1,0 +1,1035 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta name="description" content="Shop fresh groceries, fruits, vegetables and everyday essentials at Suna Groceries & Fruits. Best prices in Migori County.">
+    <meta name="keywords" content="online grocery shopping, fresh produce, groceries, fruits, vegetables, Migori, Kenya">
+    <meta name="author" content="Suna Groceries & Fruits">
+    <meta property="og:title" content="Shop - Suna Groceries & Fruits">
+    <meta property="og:description" content="Browse and shop fresh groceries, fruits, vegetables and everyday essentials with secure payments and fast delivery.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://sunagroceries.com/shop.html">
+    <meta name="theme-color" content="#2E7D32">
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    <title>Shop - Suna Groceries & Fruits</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800&family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome 6.5.1 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- ======================================================================= -->
+    <!-- FIXED NAVIGATION BAR                                                    -->
+    <!-- ======================================================================= -->
+    <header class="main-header" id="mainHeader" role="banner">
+        <div class="container nav-container">
+            <div class="logo-wrapper">
+                <a href="index.html" class="logo-link" aria-label="Suna Groceries & Fruits Home">
+                    <div class="logo-placeholder">
+                        <img src="images/suna-groceries.png" alt="Suna Groceries & Fruits Logo" class="logo-img" width="50" height="50">
+                    </div>
+                    <span class="brand-name">Suna Groceries & Fruits</span>
+                </a>
+            </div>
+            
+            <nav class="nav-links" id="navLinks" role="navigation" aria-label="Main Navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="shop.html" class="active" aria-current="page">Shop</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="fruits.html">Fruits</a></li>
+                    <li><a href="vegetables.html">Vegetables</a></li>
+                    <li><a href="groceries.html">Groceries</a></li>
+                    <li><a href="offers.html">Offers</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="delivery.html">Delivery</a></li>
+                </ul>
+            </nav>
+            
+            <div class="nav-icons">
+                <button class="icon-btn search-toggle" id="searchToggle" aria-label="Search products">
+                    <i class="fas fa-search"></i>
+                </button>
+                <a href="wishlist.html" class="icon-btn" aria-label="Wishlist">
+                    <i class="fas fa-heart"></i>
+                    <span class="badge" id="wishlistBadge">0</span>
+                </a>
+                <a href="cart.html" class="icon-btn" aria-label="Shopping Cart">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="badge" id="cartBadge">3</span>
+                </a>
+                <a href="account.html" class="icon-btn" aria-label="Customer Account">
+                    <i class="fas fa-user-circle"></i>
+                </a>
+                <a href="order-tracking.html" class="icon-btn" aria-label="Order Tracking">
+                    <i class="fas fa-truck"></i>
+                </a>
+                <button class="hamburger" id="hamburgerBtn" aria-label="Toggle Navigation Menu" aria-expanded="false">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+        
+        <div class="mobile-menu" id="mobileMenu" role="navigation" aria-label="Mobile Navigation">
+            <div class="mobile-menu-inner">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="shop.html" class="active">Shop</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="fruits.html">Fruits</a></li>
+                    <li><a href="vegetables.html">Vegetables</a></li>
+                    <li><a href="groceries.html">Groceries</a></li>
+                    <li><a href="offers.html">Offers</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="delivery.html">Delivery</a></li>
+                    <li class="mobile-divider"></li>
+                    <li><a href="wishlist.html"><i class="fas fa-heart"></i> Wishlist</a></li>
+                    <li><a href="cart.html"><i class="fas fa-shopping-cart"></i> Cart</a></li>
+                    <li><a href="account.html"><i class="fas fa-user"></i> Account</a></li>
+                    <li><a href="order-tracking.html"><i class="fas fa-truck"></i> Track Order</a></li>
+                    <li><a href="login.html"><i class="fas fa-sign-in-alt"></i> Login</a></li>
+                    <li><a href="register.html"><i class="fas fa-user-plus"></i> Register</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="search-overlay" id="searchOverlay">
+            <button class="search-close" id="searchClose" aria-label="Close Search">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="search-container">
+                <form action="shop.html" method="GET" role="search">
+                    <input type="text" placeholder="Search for fresh fruits, vegetables, groceries..." aria-label="Search products" id="searchInput">
+                    <button type="submit" aria-label="Submit search"><i class="fas fa-search"></i></button>
+                </form>
+                <div class="search-suggestions">
+                    <p>Popular searches:</p>
+                    <span class="suggestion-tag">Fresh fruits</span>
+                    <span class="suggestion-tag">Vegetables</span>
+                    <span class="suggestion-tag">Cereals</span>
+                    <span class="suggestion-tag">Dairy</span>
+                    <span class="suggestion-tag">Beverages</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ======================================================================= -->
+    <!-- PAGE BREADCRUMB                                                         -->
+    <!-- ======================================================================= -->
+    <section class="page-header" style="background-image: linear-gradient(135deg, #2E7D32 0%, #43A047 100%);">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span class="separator"><i class="fas fa-chevron-right"></i></span>
+                <span class="current">Shop</span>
+            </div>
+            <h1 class="page-title">Shop All Products</h1>
+            <p class="page-description">Browse our wide selection of fresh groceries, fruits, vegetables, and everyday essentials</p>
+        </div>
+    </section>
+
+    <!-- ======================================================================= -->
+    <!-- SHOP CONTENT WITH FILTERING AND SORTING                                 -->
+    <!-- ======================================================================= -->
+    <section class="section shop-section" aria-label="Shop Products">
+        <div class="container">
+            <div class="shop-layout">
+                <!-- Sidebar Filters -->
+                <aside class="shop-sidebar" id="shopSidebar" role="complementary" aria-label="Product filters">
+                    <button class="sidebar-close" id="sidebarClose" aria-label="Close filters">
+                        <i class="fas fa-times"></i>
+                    </button>
+                    
+                    <div class="filter-section">
+                        <h3 class="filter-title">Categories</h3>
+                        <div class="filter-group">
+                            <label class="filter-checkbox">
+                                <input type="checkbox" name="category" value="fruits" checked>
+                                <span class="checkmark"></span>
+                                Fruits <span class="count">(45)</span>
+                            </label>
+                            <label class="filter-checkbox">
+                                <input type="checkbox" name="category" value="vegetables">
+                                <span class="checkmark"></span>
+                                Vegetables <span class="count">(38)</span>
+                            </label>
+                            <label class="filter-checkbox">
+                                <input type="checkbox" name="category" value="groceries">
+                                <span class="checkmark"></span>
+                                Groceries <span class="count">(60)</span>
+                            </label>
+                            <label class="filter-checkbox">
+                                <input type="checkbox" name="category" value="cereals">
+                                <span class="checkmark"></span>
+                                Cereals & Grains <span class="count">(25)</span>
+                            </label>
+                            <label class="filter-checkbox">
+                                <input type="checkbox" name="category" value="dairy">
+                                <span class="checkmark"></span>
+                                Dairy Products <span class="count">(20)</span>
+                            </label>
+                            <label class="filter-checkbox">
+                                <input type="checkbox" name="category" value="beverages">
+                                <span class="checkmark"></span>
+                                Beverages <span class="count">(30)</span>
+                            </label>
+                            <label class="filter-checkbox">
+                                <input type="checkbox" name="category" value="household">
+                                <span class="checkmark"></span>
+                                Household Essentials <span class="count">(35)</span>
+                            </label>
+                            <label class="filter-checkbox">
+                                <input type="checkbox" name="category" value="cooking">
+                                <span class="checkmark"></span>
+                                Cooking Ingredients <span class="count">(28)</span>
+                            </label>
+                            <label class="filter-checkbox">
+                                <input type="checkbox" name="category" value="snacks">
+                                <span class="checkmark"></span>
+                                Snacks & Treats <span class="count">(22)</span>
+                            </label>
+                            <label class="filter-checkbox">
+                                <input type="checkbox" name="category" value="personal-care">
+                                <span class="checkmark"></span>
+                                Personal Care <span class="count">(18)</span>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <div class="filter-section">
+                        <h3 class="filter-title">Price Range</h3>
+                        <div class="price-range">
+                            <div class="price-inputs">
+                                <div class="price-input">
+                                    <label for="minPrice">Min</label>
+                                    <input type="number" id="minPrice" value="0" min="0" max="5000">
+                                </div>
+                                <div class="price-input">
+                                    <label for="maxPrice">Max</label>
+                                    <input type="number" id="maxPrice" value="5000" min="0" max="10000">
+                                </div>
+                            </div>
+                            <input type="range" class="price-slider" min="0" max="10000" value="5000" id="priceSlider">
+                        </div>
+                    </div>
+                    
+                    <div class="filter-section">
+                        <h3 class="filter-title">Brand</h3>
+                        <div class="filter-group">
+                            <label class="filter-checkbox">
+                                <input type="checkbox" name="brand" value="suna">
+                                <span class="checkmark"></span>
+                                Suna Fresh <span class="count">(52)</span>
+                            </label>
+                            <label class="filter-checkbox">
+                                <input type="checkbox" name="brand" value="farm">
+                                <span class="checkmark"></span>
+                                Farm Fresh <span class="count">(38)</span>
+                            </label>
+                            <label class="filter-checkbox">
+                                <input type="checkbox" name="brand" value="organic">
+                                <span class="checkmark"></span>
+                                Organic Harvest <span class="count">(27)</span>
+                            </label>
+                            <label class="filter-checkbox">
+                                <input type="checkbox" name="brand" value="green">
+                                <span class="checkmark"></span>
+                                Green Valley <span class="count">(33)</span>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <div class="filter-section">
+                        <h3 class="filter-title">Rating</h3>
+                        <div class="filter-group">
+                            <label class="filter-checkbox">
+                                <input type="checkbox" name="rating" value="5">
+                                <span class="checkmark"></span>
+                                <span class="rating-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </span>
+                                <span class="count">(5.0)</span>
+                            </label>
+                            <label class="filter-checkbox">
+                                <input type="checkbox" name="rating" value="4">
+                                <span class="checkmark"></span>
+                                <span class="rating-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </span>
+                                <span class="count">(4.5+)</span>
+                            </label>
+                            <label class="filter-checkbox">
+                                <input type="checkbox" name="rating" value="3">
+                                <span class="checkmark"></span>
+                                <span class="rating-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </span>
+                                <span class="count">(4.0+)</span>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <div class="filter-section">
+                        <h3 class="filter-title">Availability</h3>
+                        <div class="filter-group">
+                            <label class="filter-checkbox">
+                                <input type="checkbox" name="availability" value="in-stock" checked>
+                                <span class="checkmark"></span>
+                                In Stock <span class="count">(245)</span>
+                            </label>
+                            <label class="filter-checkbox">
+                                <input type="checkbox" name="availability" value="out-of-stock">
+                                <span class="checkmark"></span>
+                                Out of Stock <span class="count">(32)</span>
+                            </label>
+                            <label class="filter-checkbox">
+                                <input type="checkbox" name="availability" value="pre-order">
+                                <span class="checkmark"></span>
+                                Pre-Order <span class="count">(15)</span>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <div class="filter-actions">
+                        <button class="btn btn-primary" id="applyFilters">Apply Filters</button>
+                        <button class="btn btn-secondary" id="clearFilters">Clear All</button>
+                    </div>
+                </aside>
+                
+                <!-- Main Content -->
+                <main class="shop-main">
+                    <!-- Shop Controls -->
+                    <div class="shop-controls">
+                        <div class="shop-controls-left">
+                            <button class="filter-toggle" id="filterToggle" aria-label="Toggle filters">
+                                <i class="fas fa-sliders-h"></i>
+                                <span>Filter</span>
+                            </button>
+                            <span class="product-count" id="productCount">Showing 1-12 of 277 products</span>
+                        </div>
+                        <div class="shop-controls-right">
+                            <div class="sort-selector">
+                                <label for="sortBy">Sort by:</label>
+                                <select id="sortBy" class="sort-select">
+                                    <option value="best-selling">Best Selling</option>
+                                    <option value="newest">Newest Products</option>
+                                    <option value="price-low">Price: Low to High</option>
+                                    <option value="price-high">Price: High to Low</option>
+                                    <option value="highest-rated">Highest Rated</option>
+                                    <option value="featured">Featured</option>
+                                </select>
+                            </div>
+                            <div class="view-selector">
+                                <button class="view-btn active" data-view="grid" aria-label="Grid view">
+                                    <i class="fas fa-th"></i>
+                                </button>
+                                <button class="view-btn" data-view="list" aria-label="List view">
+                                    <i class="fas fa-list"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Products Grid -->
+                    <div class="products-grid" id="productsGrid">
+                        <!-- Product 1 -->
+                        <div class="product-card" data-category="fruits" data-price="250" data-rating="4.9" data-stock="in-stock">
+                            <div class="product-image">
+                                <img src="images/banana.jpg" alt="Fresh Bananas" loading="lazy">
+                                <button class="product-wishlist" aria-label="Add to wishlist">
+                                    <i class="far fa-heart"></i>
+                                </button>
+                                <span class="product-badge">Best Seller</span>
+                                <div class="product-quick-view">
+                                    <button class="quick-view-btn" data-product="Fresh Bananas">Quick View</button>
+                                </div>
+                            </div>
+                            <div class="product-content">
+                                <div class="product-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <span>(4.9)</span>
+                                </div>
+                                <h3 class="product-title">Fresh Bananas (1 bunch)</h3>
+                                <div class="product-price">
+                                    <span class="current-price">KSh 250</span>
+                                    <span class="original-price">KSh 300</span>
+                                </div>
+                                <div class="product-actions">
+                                    <div class="quantity-selector">
+                                        <button class="qty-btn minus" aria-label="Decrease quantity">-</button>
+                                        <input type="number" class="qty-input" value="1" min="1" max="10" step="1">
+                                        <button class="qty-btn plus" aria-label="Increase quantity">+</button>
+                                    </div>
+                                    <button class="btn btn-primary btn-sm add-to-cart" data-product="Fresh Bananas" data-price="250">
+                                        <i class="fas fa-shopping-cart"></i> Add
+                                    </button>
+                                </div>
+                                <div class="product-stock">
+                                    <span class="in-stock"><i class="fas fa-check-circle"></i> In Stock</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Product 2 -->
+                        <div class="product-card" data-category="vegetables" data-price="170" data-rating="4.6" data-stock="in-stock">
+                            <div class="product-image">
+                                <img src="images/cabbage.jpg" alt="Fresh Cabbage" loading="lazy">
+                                <button class="product-wishlist" aria-label="Add to wishlist">
+                                    <i class="far fa-heart"></i>
+                                </button>
+                                <span class="product-badge discount">15% OFF</span>
+                                <div class="product-quick-view">
+                                    <button class="quick-view-btn" data-product="Fresh Cabbage">Quick View</button>
+                                </div>
+                            </div>
+                            <div class="product-content">
+                                <div class="product-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                    <span>(4.6)</span>
+                                </div>
+                                <h3 class="product-title">Fresh Cabbage (1 head)</h3>
+                                <div class="product-price">
+                                    <span class="current-price">KSh 170</span>
+                                    <span class="original-price">KSh 200</span>
+                                </div>
+                                <div class="product-actions">
+                                    <div class="quantity-selector">
+                                        <button class="qty-btn minus" aria-label="Decrease quantity">-</button>
+                                        <input type="number" class="qty-input" value="1" min="1" max="10" step="1">
+                                        <button class="qty-btn plus" aria-label="Increase quantity">+</button>
+                                    </div>
+                                    <button class="btn btn-primary btn-sm add-to-cart" data-product="Fresh Cabbage" data-price="170">
+                                        <i class="fas fa-shopping-cart"></i> Add
+                                    </button>
+                                </div>
+                                <div class="product-stock">
+                                    <span class="in-stock"><i class="fas fa-check-circle"></i> In Stock</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Product 3 -->
+                        <div class="product-card" data-category="groceries" data-price="320" data-rating="4.8" data-stock="in-stock">
+                            <div class="product-image">
+                                <img src="images/flour.jpg" alt="Maize Flour" loading="lazy">
+                                <button class="product-wishlist" aria-label="Add to wishlist">
+                                    <i class="far fa-heart"></i>
+                                </button>
+                                <span class="product-badge">Popular</span>
+                                <div class="product-quick-view">
+                                    <button class="quick-view-btn" data-product="Maize Flour">Quick View</button>
+                                </div>
+                            </div>
+                            <div class="product-content">
+                                <div class="product-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <span>(4.8)</span>
+                                </div>
+                                <h3 class="product-title">Maize Flour (2kg)</h3>
+                                <div class="product-price">
+                                    <span class="current-price">KSh 320</span>
+                                    <span class="original-price">KSh 350</span>
+                                </div>
+                                <div class="product-actions">
+                                    <div class="quantity-selector">
+                                        <button class="qty-btn minus" aria-label="Decrease quantity">-</button>
+                                        <input type="number" class="qty-input" value="1" min="1" max="10" step="1">
+                                        <button class="qty-btn plus" aria-label="Increase quantity">+</button>
+                                    </div>
+                                    <button class="btn btn-primary btn-sm add-to-cart" data-product="Maize Flour" data-price="320">
+                                        <i class="fas fa-shopping-cart"></i> Add
+                                    </button>
+                                </div>
+                                <div class="product-stock">
+                                    <span class="in-stock"><i class="fas fa-check-circle"></i> In Stock</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Product 4 -->
+                        <div class="product-card" data-category="dairy" data-price="135" data-rating="5.0" data-stock="in-stock">
+                            <div class="product-image">
+                                <img src="images/milk.jpg" alt="Fresh Milk" loading="lazy">
+                                <button class="product-wishlist" aria-label="Add to wishlist">
+                                    <i class="far fa-heart"></i>
+                                </button>
+                                <span class="product-badge discount">10% OFF</span>
+                                <div class="product-quick-view">
+                                    <button class="quick-view-btn" data-product="Fresh Milk">Quick View</button>
+                                </div>
+                            </div>
+                            <div class="product-content">
+                                <div class="product-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <span>(5.0)</span>
+                                </div>
+                                <h3 class="product-title">Fresh Milk (1L)</h3>
+                                <div class="product-price">
+                                    <span class="current-price">KSh 135</span>
+                                    <span class="original-price">KSh 150</span>
+                                </div>
+                                <div class="product-actions">
+                                    <div class="quantity-selector">
+                                        <button class="qty-btn minus" aria-label="Decrease quantity">-</button>
+                                        <input type="number" class="qty-input" value="1" min="1" max="10" step="1">
+                                        <button class="qty-btn plus" aria-label="Increase quantity">+</button>
+                                    </div>
+                                    <button class="btn btn-primary btn-sm add-to-cart" data-product="Fresh Milk" data-price="135">
+                                        <i class="fas fa-shopping-cart"></i> Add
+                                    </button>
+                                </div>
+                                <div class="product-stock">
+                                    <span class="in-stock"><i class="fas fa-check-circle"></i> In Stock</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Product 5 -->
+                        <div class="product-card" data-category="fruits" data-price="180" data-rating="4.7" data-stock="in-stock">
+                            <div class="product-image">
+                                <img src="images/fruit1.jpg" alt="Sweet Oranges" loading="lazy">
+                                <button class="product-wishlist" aria-label="Add to wishlist">
+                                    <i class="far fa-heart"></i>
+                                </button>
+                                <div class="product-quick-view">
+                                    <button class="quick-view-btn" data-product="Sweet Oranges">Quick View</button>
+                                </div>
+                            </div>
+                            <div class="product-content">
+                                <div class="product-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                    <span>(4.7)</span>
+                                </div>
+                                <h3 class="product-title">Sweet Oranges (1kg)</h3>
+                                <div class="product-price">
+                                    <span class="current-price">KSh 180</span>
+                                </div>
+                                <div class="product-actions">
+                                    <div class="quantity-selector">
+                                        <button class="qty-btn minus" aria-label="Decrease quantity">-</button>
+                                        <input type="number" class="qty-input" value="1" min="1" max="10" step="1">
+                                        <button class="qty-btn plus" aria-label="Increase quantity">+</button>
+                                    </div>
+                                    <button class="btn btn-primary btn-sm add-to-cart" data-product="Sweet Oranges" data-price="180">
+                                        <i class="fas fa-shopping-cart"></i> Add
+                                    </button>
+                                </div>
+                                <div class="product-stock">
+                                    <span class="in-stock"><i class="fas fa-check-circle"></i> In Stock</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Product 6 -->
+                        <div class="product-card" data-category="vegetables" data-price="120" data-rating="4.5" data-stock="in-stock">
+                            <div class="product-image">
+                                <img src="images/tomato.jpg" alt="Fresh Tomatoes" loading="lazy">
+                                <button class="product-wishlist" aria-label="Add to wishlist">
+                                    <i class="far fa-heart"></i>
+                                </button>
+                                <span class="product-badge discount">8% OFF</span>
+                                <div class="product-quick-view">
+                                    <button class="quick-view-btn" data-product="Fresh Tomatoes">Quick View</button>
+                                </div>
+                            </div>
+                            <div class="product-content">
+                                <div class="product-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <span>(4.5)</span>
+                                </div>
+                                <h3 class="product-title">Fresh Tomatoes (1kg)</h3>
+                                <div class="product-price">
+                                    <span class="current-price">KSh 120</span>
+                                    <span class="original-price">KSh 130</span>
+                                </div>
+                                <div class="product-actions">
+                                    <div class="quantity-selector">
+                                        <button class="qty-btn minus" aria-label="Decrease quantity">-</button>
+                                        <input type="number" class="qty-input" value="1" min="1" max="10" step="1">
+                                        <button class="qty-btn plus" aria-label="Increase quantity">+</button>
+                                    </div>
+                                    <button class="btn btn-primary btn-sm add-to-cart" data-product="Fresh Tomatoes" data-price="120">
+                                        <i class="fas fa-shopping-cart"></i> Add
+                                    </button>
+                                </div>
+                                <div class="product-stock">
+                                    <span class="in-stock"><i class="fas fa-check-circle"></i> In Stock</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Product 7 -->
+                        <div class="product-card" data-category="groceries" data-price="450" data-rating="4.4" data-stock="in-stock">
+                            <div class="product-image">
+                                <img src="images/rice.jpg" alt="Premium Rice" loading="lazy">
+                                <button class="product-wishlist" aria-label="Add to wishlist">
+                                    <i class="far fa-heart"></i>
+                                </button>
+                                <span class="product-badge">Popular</span>
+                                <div class="product-quick-view">
+                                    <button class="quick-view-btn" data-product="Premium Rice">Quick View</button>
+                                </div>
+                            </div>
+                            <div class="product-content">
+                                <div class="product-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                    <span>(4.4)</span>
+                                </div>
+                                <h3 class="product-title">Premium Rice (2kg)</h3>
+                                <div class="product-price">
+                                    <span class="current-price">KSh 450</span>
+                                </div>
+                                <div class="product-actions">
+                                    <div class="quantity-selector">
+                                        <button class="qty-btn minus" aria-label="Decrease quantity">-</button>
+                                        <input type="number" class="qty-input" value="1" min="1" max="10" step="1">
+                                        <button class="qty-btn plus" aria-label="Increase quantity">+</button>
+                                    </div>
+                                    <button class="btn btn-primary btn-sm add-to-cart" data-product="Premium Rice" data-price="450">
+                                        <i class="fas fa-shopping-cart"></i> Add
+                                    </button>
+                                </div>
+                                <div class="product-stock">
+                                    <span class="in-stock"><i class="fas fa-check-circle"></i> In Stock</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Product 8 -->
+                        <div class="product-card" data-category="cereals" data-price="280" data-rating="4.3" data-stock="in-stock">
+                            <div class="product-image">
+                                <img src="images/cereals/maize.jpg" alt="Maize Grain" loading="lazy">
+                                <button class="product-wishlist" aria-label="Add to wishlist">
+                                    <i class="far fa-heart"></i>
+                                </button>
+                                <div class="product-quick-view">
+                                    <button class="quick-view-btn" data-product="Maize Grain">Quick View</button>
+                                </div>
+                            </div>
+                            <div class="product-content">
+                                <div class="product-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <span>(4.3)</span>
+                                </div>
+                                <h3 class="product-title">Maize Grain (2kg)</h3>
+                                <div class="product-price">
+                                    <span class="current-price">KSh 280</span>
+                                </div>
+                                <div class="product-actions">
+                                    <div class="quantity-selector">
+                                        <button class="qty-btn minus" aria-label="Decrease quantity">-</button>
+                                        <input type="number" class="qty-input" value="1" min="1" max="10" step="1">
+                                        <button class="qty-btn plus" aria-label="Increase quantity">+</button>
+                                    </div>
+                                    <button class="btn btn-primary btn-sm add-to-cart" data-product="Maize Grain" data-price="280">
+                                        <i class="fas fa-shopping-cart"></i> Add
+                                    </button>
+                                </div>
+                                <div class="product-stock">
+                                    <span class="in-stock"><i class="fas fa-check-circle"></i> In Stock</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Product 9 -->
+                        <div class="product-card" data-category="beverages" data-price="180" data-rating="4.6" data-stock="in-stock">
+                            <div class="product-image">
+                                <img src="images/beverages/juice.jpg" alt="Fresh Juice" loading="lazy">
+                                <button class="product-wishlist" aria-label="Add to wishlist">
+                                    <i class="far fa-heart"></i>
+                                </button>
+                                <span class="product-badge">Best Seller</span>
+                                <div class="product-quick-view">
+                                    <button class="quick-view-btn" data-product="Fresh Juice">Quick View</button>
+                                </div>
+                            </div>
+                            <div class="product-content">
+                                <div class="product-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <span>(4.6)</span>
+                                </div>
+                                <h3 class="product-title">Fresh Juice (1L)</h3>
+                                <div class="product-price">
+                                    <span class="current-price">KSh 180</span>
+                                    <span class="original-price">KSh 200</span>
+                                </div>
+                                <div class="product-actions">
+                                    <div class="quantity-selector">
+                                        <button class="qty-btn minus" aria-label="Decrease quantity">-</button>
+                                        <input type="number" class="qty-input" value="1" min="1" max="10" step="1">
+                                        <button class="qty-btn plus" aria-label="Increase quantity">+</button>
+                                    </div>
+                                    <button class="btn btn-primary btn-sm add-to-cart" data-product="Fresh Juice" data-price="180">
+                                        <i class="fas fa-shopping-cart"></i> Add
+                                    </button>
+                                </div>
+                                <div class="product-stock">
+                                    <span class="in-stock"><i class="fas fa-check-circle"></i> In Stock</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Product 10 -->
+                        <div class="product-card" data-category="household" data-price="350" data-rating="4.2" data-stock="in-stock">
+                            <div class="product-image">
+                                <img src="images/household/detergent.jpg" alt="Laundry Detergent" loading="lazy">
+                                <button class="product-wishlist" aria-label="Add to wishlist">
+                                    <i class="far fa-heart"></i>
+                                </button>
+                                <div class="product-quick-view">
+                                    <button class="quick-view-btn" data-product="Laundry Detergent">Quick View</button>
+                                </div>
+                            </div>
+                            <div class="product-content">
+                                <div class="product-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                    <span>(4.2)</span>
+                                </div>
+                                <h3 class="product-title">Laundry Detergent (2kg)</h3>
+                                <div class="product-price">
+                                    <span class="current-price">KSh 350</span>
+                                </div>
+                                <div class="product-actions">
+                                    <div class="quantity-selector">
+                                        <button class="qty-btn minus" aria-label="Decrease quantity">-</button>
+                                        <input type="number" class="qty-input" value="1" min="1" max="10" step="1">
+                                        <button class="qty-btn plus" aria-label="Increase quantity">+</button>
+                                    </div>
+                                    <button class="btn btn-primary btn-sm add-to-cart" data-product="Laundry Detergent" data-price="350">
+                                        <i class="fas fa-shopping-cart"></i> Add
+                                    </button>
+                                </div>
+                                <div class="product-stock">
+                                    <span class="in-stock"><i class="fas fa-check-circle"></i> In Stock</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Product 11 -->
+                        <div class="product-card" data-category="cooking" data-price="150" data-rating="4.8" data-stock="in-stock">
+                            <div class="product-image">
+                                <img src="images/cooking/oil.jpg" alt="Cooking Oil" loading="lazy">
+                                <button class="product-wishlist" aria-label="Add to wishlist">
+                                    <i class="far fa-heart"></i>
+                                </button>
+                                <span class="product-badge">Popular</span>
+                                <div class="product-quick-view">
+                                    <button class="quick-view-btn" data-product="Cooking Oil">Quick View</button>
+                                </div>
+                            </div>
+                            <div class="product-content">
+                                <div class="product-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <span>(4.8)</span>
+                                </div>
+                                <h3 class="product-title">Cooking Oil (1L)</h3>
+                                <div class="product-price">
+                                    <span class="current-price">KSh 150</span>
+                                </div>
+                                <div class="product-actions">
+                                    <div class="quantity-selector">
+                                        <button class="qty-btn minus" aria-label="Decrease quantity">-</button>
+                                        <input type="number" class="qty-input" value="1" min="1" max="10" step="1">
+                                        <button class="qty-btn plus" aria-label="Increase quantity">+</button>
+                                    </div>
+                                    <button class="btn btn-primary btn-sm add-to-cart" data-product="Cooking Oil" data-price="150">
+                                        <i class="fas fa-shopping-cart"></i> Add
+                                    </button>
+                                </div>
+                                <div class="product-stock">
+                                    <span class="in-stock"><i class="fas fa-check-circle"></i> In Stock</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Product 12 -->
+                        <div class="product-card" data-category="snacks" data-price="200" data-rating="4.5" data-stock="in-stock">
+                            <div class="product-image">
+                                <img src="images/snacks/chips.jpg" alt="Potato Chips" loading="lazy">
+                                <button class="product-wishlist" aria-label="Add to wishlist">
+                                    <i class="far fa-heart"></i>
+                                </button>
+                                <div class="product-quick-view">
+                                    <button class="quick-view-btn" data-product="Potato Chips">Quick View</button>
+                                </div>
+                            </div>
+                            <div class="product-content">
+                                <div class="product-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <span>(4.5)</span>
+                                </div>
+                                <h3 class="product-title">Potato Chips (200g)</h3>
+                                <div class="product-price">
+                                    <span class="current-price">KSh 200</span>
+                                </div>
+                                <div class="product-actions">
+                                    <div class="quantity-selector">
+                                        <button class="qty-btn minus" aria-label="Decrease quantity">-</button>
+                                        <input type="number" class="qty-input" value="1" min="1" max="10" step="1">
+                                        <button class="qty-btn plus" aria-label="Increase quantity">+</button>
+                                    </div>
+                                    <button class="btn btn-primary btn-sm add-to-cart" data-product="Potato Chips" data-price="200">
+                                        <i class="fas fa-shopping-cart"></i> Add
+                                    </button>
+                                </div>
+                                <div class="product-stock">
+                                    <span class="in-stock"><i class="fas fa-check-circle"></i> In Stock</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Pagination -->
+                    <div class="pagination" id="pagination">
+                        <button class="page-btn prev" disabled aria-label="Previous page">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        <button class="page-btn active" data-page="1">1</button>
+                        <button class="page-btn" data-page="2">2</button>
+                        <button class="page-btn" data-page="3">3</button>
+                        <span class="page-dots">...</span>
+                        <button class="page-btn" data-page="12">12</button>
+                        <button class="page-btn" data-page="13">13</button>
+                        <button class="page-btn next" aria-label="Next page">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </main>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================================================= -->
+    <!-- FOOTER SECTION                                                          -->
+    <!-- ======================================================================= -->
+    <footer class="main-footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo-wrapper">
+                        <div class="footer-logo">
+                            <img src="images/logo.png" alt="Suna Groceries & Fruits" loading="lazy">
+                        </div>
+                        <span class="footer-brand">Suna Groceries & Fruits</span>
+                    </div>
+                    <p class="footer-about">Your trusted neighborhood grocery store in Suna, Migori Town. We deliver fresh, high-quality products with exceptional service.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="delivery.html">Delivery Information</a></li>
+                        <li><a href="offers.html">Special Offers</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="fruits.html">Fresh Fruits</a></li>
+                        <li><a href="vegetables.html">Vegetables</a></li>
+                        <li><a href="groceries.html">Groceries</a></li>
+                        <li><a href="cereals.html">Cereals & Grains</a></li>
+                        <li><a href="beverages.html">Beverages</a></li>
+                        <li><a href="shop.html">All Products</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Customer Service</h3>
+                    <ul>
+                        <li><a href="account.html">My Account</a></li>
+                        <li><a href="orders.html">Order History</a></li>
+                        <li><a href="order-tracking.html">Track Order</a></li>
+                        <li><a href="wishlist.html">Wishlist</a></li>
+                        <li><a href="cart.html">Shopping Cart</a></li>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact Information</h3>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> Suna, Migori Town, Migori County, Kenya</li>
+                        <li><i class="fas fa-phone"></i> +254 712 345 678</li>
+                        <li><i class="fas fa-phone"></i> +254 723 456 789</li>
+                        <li><i class="fas fa-envelope"></i> info@sunagroceries.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Sat: 7:00 AM - 9:00 PM<br>Sun: 8:00 AM - 6:00 PM</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Accepted Payments</h3>
+                    <div class="payment-methods">
+                        <i class="fab fa-cc-visa" title="Visa"></i>
+                        <i class="fab fa-cc-mastercard" title="Mastercard"></i>
+                        <i class="fas fa-mobile-alt" title="M-Pesa"></i>
+                        <i class="fas fa-mobile-alt" title="Airtel Money"></i>
+                        <i class="fas fa-university" title="Bank Transfer"></i>
+                        <i class="fas fa-money-bill-wave" title="Cash on Delivery"></i>
+                    </div>
+                    
+                    <div class="delivery-partners">
+                        <h4>Delivery Partners</h4>
+                        <div class="delivery-icons">
+                            <i class="fas fa-truck" title="Fast Delivery"></i>
+                            <i class="fas fa-motorcycle" title="Boda Delivery"></i>
+                            <i class="fas fa-shipping-fast" title="Express Shipping"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="app-download">
+                        <h4>Download Our App</h4>
+                        <div class="app-buttons">
+                            <a href="#" class="app-btn"><i class="fab fa-apple"></i> App Store</a>
+                            <a href="#" class="app-btn"><i class="fab fa-google-play"></i> Google Play</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <p>&copy; 2026 Suna Groceries & Fruits. All rights reserved. | <a href="privacy-policy.html">Privacy Policy</a> | <a href="terms.html">Terms of Service</a></p>
+                </div>
+                <div class="footer-location">
+                    <p><i class="fas fa-map-pin"></i> Serving Migori County and beyond</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ======================================================================= -->
+    <!-- FLOATING WHATSAPP BUTTON                                               -->
+    <!-- ======================================================================= -->
+    <a href="#" class="floating-whatsapp" id="floatingWhatsApp" aria-label="Contact us on WhatsApp" target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-tooltip">Chat with us</span>
+    </a>
+
+    <!-- ======================================================================= -->
+    <!-- BACK TO TOP BUTTON                                                     -->
+    <!-- ======================================================================= -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- ======================================================================= -->
+    <!-- TOAST NOTIFICATION                                                      -->
+    <!-- ======================================================================= -->
+    <div class="toast-notification" id="toastNotification" role="alert">
+        <div class="toast-icon">
+            <i class="fas fa-check-circle"></i>
+        </div>
+        <div class="toast-message" id="toastMessage">Item added to cart!</div>
+        <button class="toast-close" id="toastClose" aria-label="Close notification">
+            <i class="fas fa-times"></i>
+        </button>
+    </div>
+
+    <!-- ======================================================================= -->
+    <!-- CART INDICATOR                                                         -->
+    <!-- ======================================================================= -->
+    <div class="cart-indicator" id="cartIndicator">
+        <a href="cart.html">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="cart-count" id="cartCount">3</span>
+        </a>
+    </div>
+
+    <!-- ======================================================================= -->
+    <!-- JAVASCRIPT                                                              -->
+    <!-- ======================================================================= -->
+    <script src="js/script.js" defer></script>
+</body>
+</html>

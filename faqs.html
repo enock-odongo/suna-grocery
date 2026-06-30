@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta name="description" content="Frequently Asked Questions - Suna Groceries & Fruits. Find answers to common questions.">
+    <meta name="keywords" content="faq, frequently asked questions, help, support, Migori, Kenya">
+    <meta name="author" content="Suna Groceries & Fruits">
+    <meta property="og:title" content="FAQ - Suna Groceries & Fruits">
+    <meta property="og:description" content="Find answers to common questions.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://sunagroceries.com/faq.html">
+    <meta name="theme-color" content="#2E7D32">
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    <title>FAQ - Suna Groceries & Fruits</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="main-header" id="mainHeader" role="banner">
+        <div class="container nav-container">
+            <div class="logo-wrapper">
+                <a href="index.html" class="logo-link" aria-label="Suna Groceries & Fruits Home">
+                    <div class="logo-placeholder"><img src="images/logo.png" alt="Suna Groceries & Fruits Logo" class="logo-img" width="50" height="50"></div>
+                    <span class="brand-name">Suna Groceries & Fruits</span>
+                </a>
+            </div>
+            <nav class="nav-links" id="navLinks" role="navigation" aria-label="Main Navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="fruits.html">Fruits</a></li>
+                    <li><a href="vegetables.html">Vegetables</a></li>
+                    <li><a href="groceries.html">Groceries</a></li>
+                    <li><a href="offers.html">Offers</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="faq.html" class="active" aria-current="page">FAQ</a></li>
+                    <li><a href="delivery.html">Delivery</a></li>
+                </ul>
+            </nav>
+            <div class="nav-icons">
+                <button class="icon-btn search-toggle" id="searchToggle" aria-label="Search products"><i class="fas fa-search"></i></button>
+                <a href="wishlist.html" class="icon-btn" aria-label="Wishlist"><i class="fas fa-heart"></i><span class="badge" id="wishlistBadge">0</span></a>
+                <a href="cart.html" class="icon-btn" aria-label="Shopping Cart"><i class="fas fa-shopping-cart"></i><span class="badge" id="cartBadge">3</span></a>
+                <a href="account.html" class="icon-btn" aria-label="Customer Account"><i class="fas fa-user-circle"></i></a>
+                <a href="order-tracking.html" class="icon-btn" aria-label="Order Tracking"><i class="fas fa-truck"></i></a>
+                <button class="hamburger" id="hamburgerBtn" aria-label="Toggle Navigation Menu" aria-expanded="false">
+                    <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+                </button>
+            </div>
+        </div>
+        <div class="mobile-menu" id="mobileMenu" role="navigation" aria-label="Mobile Navigation">
+            <div class="mobile-menu-inner">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="fruits.html">Fruits</a></li>
+                    <li><a href="vegetables.html">Vegetables</a></li>
+                    <li><a href="groceries.html">Groceries</a></li>
+                    <li><a href="offers.html">Offers</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="faq.html" class="active">FAQ</a></li>
+                    <li><a href="delivery.html">Delivery</a></li>
+                    <li class="mobile-divider"></li>
+                    <li><a href="wishlist.html"><i class="fas fa-heart"></i> Wishlist</a></li>
+                    <li><a href="cart.html"><i class="fas fa-shopping-cart"></i> Cart</a></li>
+                    <li><a href="account.html"><i class="fas fa-user"></i> Account</a></li>
+                    <li><a href="order-tracking.html"><i class="fas fa-truck"></i> Track Order</a></li>
+                    <li><a href="login.html"><i class="fas fa-sign-in-alt"></i> Login</a></li>
+                    <li><a href="register.html"><i class="fas fa-user-plus"></i> Register</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="search-overlay" id="searchOverlay">
+            <button class="search-close" id="searchClose" aria-label="Close Search"><i class="fas fa-times"></i></button>
+            <div class="search-container">
+                <form action="shop.html" method="GET" role="search">
+                    <input type="text" placeholder="Search for products..." aria-label="Search products" id="searchInput">
+                    <button type="submit" aria-label="Submit search"><i class="fas fa-search"></i></button>
+                </form>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-header" style="background-image: linear-gradient(135deg, #2E7D32 0%, #43A047 100%);">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span class="separator"><i class="fas fa-chevron-right"></i></span>
+                <span class="current">FAQ</span>
+            </div>
+            <h1 class="page-title">Frequently Asked Questions</h1>
+            <p class="page-description">Find answers to the most common questions about Suna Groceries & Fruits</p>
+        </div>
+    </section>
+
+    <section class="section" aria-label="FAQ">
+        <div class="container">
+            <div class="faq-search">
+                <div class="faq-search-wrapper">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="faqSearch" placeholder="Search for questions...">
+                </div>
+            </div>
+
+            <div class="faq-categories">
+                <button class="faq-category-btn active" data-category="all">All Questions</button>
+                <button class="faq-category-btn" data-category="orders">Orders</button>
+                <button class="faq-category-btn" data-category="delivery">Delivery</button>
+                <button class="faq-category-btn" data-category="payment">Payment</button>
+                <button class="faq-category-btn" data-category="products">Products</button>
+                <button class="faq-category-btn" data-category="account">Account</button>
+            </div>
+
+            <div class="faq-list">
+                <div class="faq-item" data-category="orders">
+                    <div class="faq-question">
+                        <span>How do I place an order?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Placing an order is easy! Simply browse our products, add items to your cart, proceed to checkout, enter your delivery details, choose your payment method, and confirm your order. You'll receive a confirmation email and SMS with your order details.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="orders">
+                    <div class="faq-question">
+                        <span>Can I modify or cancel my order?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>You can modify or cancel your order within 30 minutes of placing it. Contact our customer support team immediately at +254 712 345 678 for assistance. Once the order is processed for packing, modifications may not be possible.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="delivery">
+                    <div class="faq-question">
+                        <span>What areas do you deliver to?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Currently, we deliver to all areas within Migori County, including Migori Town, Rongo, Awendo, Uriri, Nyatike, and Kuria regions. We're expanding to serve customers across Kenya in the near future.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="delivery">
+                    <div class="faq-question">
+                        <span>How much does delivery cost?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Delivery is free for orders above KSh 2,000. For orders under KSh 2,000, a delivery fee of KSh 200 applies. Express delivery is available at an additional cost of KSh 500.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="delivery">
+                    <div class="faq-question">
+                        <span>How long does delivery take?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We offer same-day delivery for orders placed before 2:00 PM within Migori Town. Next-day delivery is available for other areas. You'll receive a notification with your estimated delivery time.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="payment">
+                    <div class="faq-question">
+                        <span>What payment methods do you accept?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We accept M-Pesa, Airtel Money, Visa, Mastercard, Bank Transfer, and Cash on Delivery. All transactions are secure and encrypted for your safety.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="payment">
+                    <div class="faq-question">
+                        <span>Is my payment information secure?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, all payments are processed through secure, encrypted channels. We do not store your payment information on our servers. Your financial data is protected by industry-standard security protocols.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="products">
+                    <div class="faq-question">
+                        <span>Where do your products come from?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We source our products directly from local farmers and trusted suppliers in Migori County and surrounding regions. This ensures the freshest produce and supports our local community.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="products">
+                    <div class="faq-question">
+                        <span>What if I'm not satisfied with my order?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We guarantee the quality of all our products. If you're not satisfied with your order, please contact us within 24 hours of delivery. We'll arrange a replacement or full refund promptly.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="account">
+                    <div class="faq-question">
+                        <span>How do I create an account?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Creating an account is simple! Click on the "Register" button, fill in your details including name, phone number, email, and password. Once registered, you'll be able to place orders, track deliveries, and manage your profile.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-category="account">
+                    <div class="faq-question">
+                        <span>How do I reset my password?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>If you've forgotten your password, click on "Forgot Password" on the login page. Enter your email address, and we'll send you a password reset link. Follow the instructions to create a new password.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-contact">
+                <h3>Still Have Questions?</h3>
+                <p>Our customer support team is ready to help you 24/7.</p>
+                <div class="faq-contact-buttons">
+                    <a href="contact.html" class="btn btn-primary">Contact Us</a>
+                    <a href="#" class="btn btn-whatsapp"><i class="fab fa-whatsapp"></i> Chat on WhatsApp</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo-wrapper">
+                        <div class="footer-logo"><img src="images/logo.png" alt="Suna Groceries & Fruits" loading="lazy"></div>
+                        <span class="footer-brand">Suna Groceries & Fruits</span>
+                    </div>
+                    <p class="footer-about">Your trusted neighborhood grocery store in Suna, Migori Town.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="delivery.html">Delivery Information</a></li>
+                        <li><a href="offers.html">Special Offers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="fruits.html">Fresh Fruits</a></li>
+                        <li><a href="vegetables.html">Vegetables</a></li>
+                        <li><a href="groceries.html">Groceries</a></li>
+                        <li><a href="cereals.html">Cereals & Grains</a></li>
+                        <li><a href="beverages.html">Beverages</a></li>
+                        <li><a href="shop.html">All Products</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Customer Service</h3>
+                    <ul>
+                        <li><a href="account.html">My Account</a></li>
+                        <li><a href="orders.html">Order History</a></li>
+                        <li><a href="order-tracking.html">Track Order</a></li>
+                        <li><a href="wishlist.html">Wishlist</a></li>
+                        <li><a href="cart.html">Shopping Cart</a></li>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Information</h3>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> Suna, Migori Town, Migori County, Kenya</li>
+                        <li><i class="fas fa-phone"></i> +254 712 345 678</li>
+                        <li><i class="fas fa-envelope"></i> info@sunagroceries.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Sat: 7:00 AM - 9:00 PM<br>Sun: 8:00 AM - 6:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <p>&copy; 2026 Suna Groceries & Fruits. All rights reserved. | <a href="privacy-policy.html">Privacy Policy</a> | <a href="terms.html">Terms of Service</a></p>
+                </div>
+                <div class="footer-location">
+                    <p><i class="fas fa-map-pin"></i> Serving Migori County and beyond</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#" class="floating-whatsapp" id="floatingWhatsApp" aria-label="Contact us on WhatsApp" target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-tooltip">Chat with us</span>
+    </a>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <div class="toast-notification" id="toastNotification" role="alert">
+        <div class="toast-icon"><i class="fas fa-check-circle"></i></div>
+        <div class="toast-message" id="toastMessage">Thank you for reading!</div>
+        <button class="toast-close" id="toastClose" aria-label="Close notification"><i class="fas fa-times"></i></button>
+    </div>
+
+    <div class="cart-indicator" id="cartIndicator">
+        <a href="cart.html">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="cart-count" id="cartCount">3</span>
+        </a>
+    </div>
+
+    <script src="js/script.js" defer></script>
+</body>
+</html>

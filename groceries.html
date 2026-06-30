@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta name="description" content="Shop groceries at Suna Groceries & Fruits. Everyday essentials, cooking ingredients, household items and more.">
+    <meta name="keywords" content="groceries, household essentials, cooking ingredients, food staples, Migori, Kenya">
+    <meta name="author" content="Suna Groceries & Fruits">
+    <meta property="og:title" content="Groceries - Suna Groceries & Fruits">
+    <meta property="og:description" content="Shop everyday groceries and household essentials.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://sunagroceries.com/groceries.html">
+    <meta name="theme-color" content="#2E7D32">
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    <title>Groceries - Suna Groceries & Fruits</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="main-header" id="mainHeader" role="banner">
+        <div class="container nav-container">
+            <div class="logo-wrapper">
+                <a href="index.html" class="logo-link" aria-label="Suna Groceries & Fruits Home">
+                    <div class="logo-placeholder"><img src="images/logo.png" alt="Suna Groceries & Fruits Logo" class="logo-img" width="50" height="50"></div>
+                    <span class="brand-name">Suna Groceries & Fruits</span>
+                </a>
+            </div>
+            <nav class="nav-links" id="navLinks" role="navigation" aria-label="Main Navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="fruits.html">Fruits</a></li>
+                    <li><a href="vegetables.html">Vegetables</a></li>
+                    <li><a href="groceries.html" class="active" aria-current="page">Groceries</a></li>
+                    <li><a href="offers.html">Offers</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="delivery.html">Delivery</a></li>
+                </ul>
+            </nav>
+            <div class="nav-icons">
+                <button class="icon-btn search-toggle" id="searchToggle" aria-label="Search products"><i class="fas fa-search"></i></button>
+                <a href="wishlist.html" class="icon-btn" aria-label="Wishlist"><i class="fas fa-heart"></i><span class="badge" id="wishlistBadge">0</span></a>
+                <a href="cart.html" class="icon-btn" aria-label="Shopping Cart"><i class="fas fa-shopping-cart"></i><span class="badge" id="cartBadge">3</span></a>
+                <a href="account.html" class="icon-btn" aria-label="Customer Account"><i class="fas fa-user-circle"></i></a>
+                <a href="order-tracking.html" class="icon-btn" aria-label="Order Tracking"><i class="fas fa-truck"></i></a>
+                <button class="hamburger" id="hamburgerBtn" aria-label="Toggle Navigation Menu" aria-expanded="false">
+                    <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+                </button>
+            </div>
+        </div>
+        <div class="mobile-menu" id="mobileMenu" role="navigation" aria-label="Mobile Navigation">
+            <div class="mobile-menu-inner">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="fruits.html">Fruits</a></li>
+                    <li><a href="vegetables.html">Vegetables</a></li>
+                    <li><a href="groceries.html" class="active">Groceries</a></li>
+                    <li><a href="offers.html">Offers</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="delivery.html">Delivery</a></li>
+                    <li class="mobile-divider"></li>
+                    <li><a href="wishlist.html"><i class="fas fa-heart"></i> Wishlist</a></li>
+                    <li><a href="cart.html"><i class="fas fa-shopping-cart"></i> Cart</a></li>
+                    <li><a href="account.html"><i class="fas fa-user"></i> Account</a></li>
+                    <li><a href="order-tracking.html"><i class="fas fa-truck"></i> Track Order</a></li>
+                    <li><a href="login.html"><i class="fas fa-sign-in-alt"></i> Login</a></li>
+                    <li><a href="register.html"><i class="fas fa-user-plus"></i> Register</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="search-overlay" id="searchOverlay">
+            <button class="search-close" id="searchClose" aria-label="Close Search"><i class="fas fa-times"></i></button>
+            <div class="search-container">
+                <form action="shop.html" method="GET" role="search">
+                    <input type="text" placeholder="Search for groceries..." aria-label="Search products" id="searchInput">
+                    <button type="submit" aria-label="Submit search"><i class="fas fa-search"></i></button>
+                </form>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-header" style="background-image: linear-gradient(135deg, #333333 0%, #666666 100%);">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span class="separator"><i class="fas fa-chevron-right"></i></span>
+                <a href="categories.html">Categories</a>
+                <span class="separator"><i class="fas fa-chevron-right"></i></span>
+                <span class="current">Groceries</span>
+            </div>
+            <h1 class="page-title">Groceries & Essentials</h1>
+            <p class="page-description">Everything you need for your daily household needs at the best prices</p>
+        </div>
+    </section>
+
+    <section class="section category-description">
+        <div class="container">
+            <div class="category-info">
+                <div class="category-info-text">
+                    <h2>Everyday Essentials at Your Fingertips</h2>
+                    <p>Stock up on all your household essentials with Suna Groceries & Fruits. From cooking ingredients to household supplies, we have everything you need delivered fresh to your doorstep.</p>
+                    <div class="category-features">
+                        <span><i class="fas fa-check-circle"></i> Wide selection</span>
+                        <span><i class="fas fa-check-circle"></i> Best prices</span>
+                        <span><i class="fas fa-check-circle"></i> Quality brands</span>
+                        <span><i class="fas fa-check-circle"></i> Quick delivery</span>
+                    </div>
+                </div>
+                <div class="category-info-image">
+                    <img src="images/groceries/category-banner.jpg" alt="Groceries assortment" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section products-section" aria-label="Groceries Products">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-header-left">
+                    <span class="section-subtitle">Our Selection</span>
+                    <h2 class="section-title">Groceries & Essentials</h2>
+                </div>
+                <div class="section-controls">
+                    <div class="sort-selector">
+                        <label for="sortGroceries">Sort by:</label>
+                        <select id="sortGroceries" class="sort-select">
+                            <option value="best-selling">Best Selling</option>
+                            <option value="newest">Newest</option>
+                            <option value="price-low">Price: Low to High</option>
+                            <option value="price-high">Price: High to Low</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="products-grid">
+                <div class="product-card" data-category="groceries" data-price="320" data-rating="4.8" data-stock="in-stock">
+                    <div class="product-image">
+                        <img src="images/groceries/flour.jpg" alt="Maize Flour" loading="lazy">
+                        <button class="product-wishlist" aria-label="Add to wishlist"><i class="far fa-heart"></i></button>
+                        <span class="product-badge">Best Seller</span>
+                        <div class="product-quick-view">
+                            <button class="quick-view-btn" data-product="Maize Flour">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <h3 class="product-title">Maize Flour (2kg)</h3>
+                        <div class="product-price">
+                            <span class="current-price">KSh 320</span>
+                            <span class="original-price">KSh 350</span>
+                        </div>
+                        <div class="product-actions">
+                            <div class="quantity-selector">
+                                <button class="qty-btn minus" aria-label="Decrease quantity">-</button>
+                                <input type="number" class="qty-input" value="1" min="1" max="10" step="1">
+                                <button class="qty-btn plus" aria-label="Increase quantity">+</button>
+                            </div>
+                            <button class="btn btn-primary btn-sm add-to-cart" data-product="Maize Flour" data-price="320">
+                                <i class="fas fa-shopping-cart"></i> Add
+                            </button>
+                        </div>
+                        <div class="product-stock">
+                            <span class="in-stock"><i class="fas fa-check-circle"></i> In Stock</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="groceries" data-price="450" data-rating="4.4" data-stock="in-stock">
+                    <div class="product-image">
+                        <img src="images/groceries/rice.jpg" alt="Premium Rice" loading="lazy">
+                        <button class="product-wishlist" aria-label="Add to wishlist"><i class="far fa-heart"></i></button>
+                        <span class="product-badge">Popular</span>
+                        <div class="product-quick-view">
+                            <button class="quick-view-btn" data-product="Premium Rice">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                            <span>(4.4)</span>
+                        </div>
+                        <h3 class="product-title">Premium Rice (2kg)</h3>
+                        <div class="product-price">
+                            <span class="current-price">KSh 450</span>
+                        </div>
+                        <div class="product-actions">
+                            <div class="quantity-selector">
+                                <button class="qty-btn minus" aria-label="Decrease quantity">-</button>
+                                <input type="number" class="qty-input" value="1" min="1" max="10" step="1">
+                                <button class="qty-btn plus" aria-label="Increase quantity">+</button>
+                            </div>
+                            <button class="btn btn-primary btn-sm add-to-cart" data-product="Premium Rice" data-price="450">
+                                <i class="fas fa-shopping-cart"></i> Add
+                            </button>
+                        </div>
+                        <div class="product-stock">
+                            <span class="in-stock"><i class="fas fa-check-circle"></i> In Stock</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="groceries" data-price="150" data-rating="4.8" data-stock="in-stock">
+                    <div class="product-image">
+                        <img src="images/groceries/oil.jpg" alt="Cooking Oil" loading="lazy">
+                        <button class="product-wishlist" aria-label="Add to wishlist"><i class="far fa-heart"></i></button>
+                        <span class="product-badge">Popular</span>
+                        <div class="product-quick-view">
+                            <button class="quick-view-btn" data-product="Cooking Oil">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <h3 class="product-title">Cooking Oil (1L)</h3>
+                        <div class="product-price">
+                            <span class="current-price">KSh 150</span>
+                        </div>
+                        <div class="product-actions">
+                            <div class="quantity-selector">
+                                <button class="qty-btn minus" aria-label="Decrease quantity">-</button>
+                                <input type="number" class="qty-input" value="1" min="1" max="10" step="1">
+                                <button class="qty-btn plus" aria-label="Increase quantity">+</button>
+                            </div>
+                            <button class="btn btn-primary btn-sm add-to-cart" data-product="Cooking Oil" data-price="150">
+                                <i class="fas fa-shopping-cart"></i> Add
+                            </button>
+                        </div>
+                        <div class="product-stock">
+                            <span class="in-stock"><i class="fas fa-check-circle"></i> In Stock</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="groceries" data-price="200" data-rating="4.2" data-stock="in-stock">
+                    <div class="product-image">
+                        <img src="images/groceries/sugar.jpg" alt="White Sugar" loading="lazy">
+                        <button class="product-wishlist" aria-label="Add to wishlist"><i class="far fa-heart"></i></button>
+                        <div class="product-quick-view">
+                            <button class="quick-view-btn" data-product="White Sugar">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                            <span>(4.2)</span>
+                        </div>
+                        <h3 class="product-title">White Sugar (1kg)</h3>
+                        <div class="product-price">
+                            <span class="current-price">KSh 200</span>
+                        </div>
+                        <div class="product-actions">
+                            <div class="quantity-selector">
+                                <button class="qty-btn minus" aria-label="Decrease quantity">-</button>
+                                <input type="number" class="qty-input" value="1" min="1" max="10" step="1">
+                                <button class="qty-btn plus" aria-label="Increase quantity">+</button>
+                            </div>
+                            <button class="btn btn-primary btn-sm add-to-cart" data-product="White Sugar" data-price="200">
+                                <i class="fas fa-shopping-cart"></i> Add
+                            </button>
+                        </div>
+                        <div class="product-stock">
+                            <span class="in-stock"><i class="fas fa-check-circle"></i> In Stock</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="groceries" data-price="180" data-rating="4.5" data-stock="in-stock">
+                    <div class="product-image">
+                        <img src="images/groceries/salt.jpg" alt="Table Salt" loading="lazy">
+                        <button class="product-wishlist" aria-label="Add to wishlist"><i class="far fa-heart"></i></button>
+                        <div class="product-quick-view">
+                            <button class="quick-view-btn" data-product="Table Salt">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.5)</span>
+                        </div>
+                        <h3 class="product-title">Table Salt (1kg)</h3>
+                        <div class="product-price">
+                            <span class="current-price">KSh 180</span>
+                        </div>
+                        <div class="product-actions">
+                            <div class="quantity-selector">
+                                <button class="qty-btn minus" aria-label="Decrease quantity">-</button>
+                                <input type="number" class="qty-input" value="1" min="1" max="10" step="1">
+                                <button class="qty-btn plus" aria-label="Increase quantity">+</button>
+                            </div>
+                            <button class="btn btn-primary btn-sm add-to-cart" data-product="Table Salt" data-price="180">
+                                <i class="fas fa-shopping-cart"></i> Add
+                            </button>
+                        </div>
+                        <div class="product-stock">
+                            <span class="in-stock"><i class="fas fa-check-circle"></i> In Stock</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="groceries" data-price="120" data-rating="4.3" data-stock="in-stock">
+                    <div class="product-image">
+                        <img src="images/groceries/tea.jpg" alt="Tea Leaves" loading="lazy">
+                        <button class="product-wishlist" aria-label="Add to wishlist"><i class="far fa-heart"></i></button>
+                        <div class="product-quick-view">
+                            <button class="quick-view-btn" data-product="Tea Leaves">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(4.3)</span>
+                        </div>
+                        <h3 class="product-title">Tea Leaves (500g)</h3>
+                        <div class="product-price">
+                            <span class="current-price">KSh 120</span>
+                        </div>
+                        <div class="product-actions">
+                            <div class="quantity-selector">
+                                <button class="qty-btn minus" aria-label="Decrease quantity">-</button>
+                                <input type="number" class="qty-input" value="1" min="1" max="10" step="1">
+                                <button class="qty-btn plus" aria-label="Increase quantity">+</button>
+                            </div>
+                            <button class="btn btn-primary btn-sm add-to-cart" data-product="Tea Leaves" data-price="120">
+                                <i class="fas fa-shopping-cart"></i> Add
+                            </button>
+                        </div>
+                        <div class="product-stock">
+                            <span class="in-stock"><i class="fas fa-check-circle"></i> In Stock</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="pagination">
+                <button class="page-btn prev" disabled><i class="fas fa-chevron-left"></i></button>
+                <button class="page-btn active">1</button>
+                <button class="page-btn">2</button>
+                <button class="page-btn">3</button>
+                <span class="page-dots">...</span>
+                <button class="page-btn">5</button>
+                <button class="page-btn next"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo-wrapper">
+                        <div class="footer-logo"><img src="images/logo.png" alt="Suna Groceries & Fruits" loading="lazy"></div>
+                        <span class="footer-brand">Suna Groceries & Fruits</span>
+                    </div>
+                    <p class="footer-about">Your trusted neighborhood grocery store in Suna, Migori Town.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="delivery.html">Delivery Information</a></li>
+                        <li><a href="offers.html">Special Offers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="fruits.html">Fresh Fruits</a></li>
+                        <li><a href="vegetables.html">Vegetables</a></li>
+                        <li><a href="groceries.html">Groceries</a></li>
+                        <li><a href="cereals.html">Cereals & Grains</a></li>
+                        <li><a href="beverages.html">Beverages</a></li>
+                        <li><a href="shop.html">All Products</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Customer Service</h3>
+                    <ul>
+                        <li><a href="account.html">My Account</a></li>
+                        <li><a href="orders.html">Order History</a></li>
+                        <li><a href="order-tracking.html">Track Order</a></li>
+                        <li><a href="wishlist.html">Wishlist</a></li>
+                        <li><a href="cart.html">Shopping Cart</a></li>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Information</h3>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> Suna, Migori Town, Migori County, Kenya</li>
+                        <li><i class="fas fa-phone"></i> +254 712 345 678</li>
+                        <li><i class="fas fa-envelope"></i> info@sunagroceries.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Sat: 7:00 AM - 9:00 PM<br>Sun: 8:00 AM - 6:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <p>&copy; 2026 Suna Groceries & Fruits. All rights reserved. | <a href="privacy-policy.html">Privacy Policy</a> | <a href="terms.html">Terms of Service</a></p>
+                </div>
+                <div class="footer-location">
+                    <p><i class="fas fa-map-pin"></i> Serving Migori County and beyond</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#" class="floating-whatsapp" id="floatingWhatsApp" aria-label="Contact us on WhatsApp" target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-tooltip">Chat with us</span>
+    </a>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <div class="toast-notification" id="toastNotification" role="alert">
+        <div class="toast-icon"><i class="fas fa-check-circle"></i></div>
+        <div class="toast-message" id="toastMessage">Item added to cart!</div>
+        <button class="toast-close" id="toastClose" aria-label="Close notification"><i class="fas fa-times"></i></button>
+    </div>
+
+    <div class="cart-indicator" id="cartIndicator">
+        <a href="cart.html">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="cart-count" id="cartCount">3</span>
+        </a>
+    </div>
+
+    <script src="js/script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,1316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta name="description" content="Suna Groceries & Fruits - Fresh groceries, fruits, vegetables and everyday essentials delivered to your doorstep in Migori County, Kenya.">
+    <meta name="keywords" content="groceries, fruits, vegetables, fresh produce, online shopping, Migori, Kenya, grocery delivery, fresh food">
+    <meta name="author" content="Suna Groceries & Fruits">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Suna Groceries & Fruits - Fresh Groceries & Fruits Delivered">
+    <meta property="og:description" content="Shop fresh fruits, vegetables, groceries, dairy, cereals and more. Secure payments, fast delivery across Migori County.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://sunagroceries.com">
+    <meta property="og:image" content="https://sunagroceries.com/images/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Suna Groceries & Fruits - Fresh Groceries & Fruits Delivered">
+    <meta name="twitter:description" content="Shop fresh produce and groceries online with secure payments and fast delivery in Migori County.">
+    <meta name="theme-color" content="#2E7D32">
+    <link rel="icon" href="images/suna-groceries.png" type="image/x-icon">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+    <title>Suna Groceries & Fruits - Fresh Groceries & Fruits Delivered to Your Doorstep</title>
+    
+    <!-- Google Fonts: Poppins, Inter, Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800&family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome 6.5.1 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="css/styles.css">
+    
+    <!-- Preload critical images -->
+    <link rel="preload" as="image" href="images/happy-customer.png">
+    <link rel="preload" as="image" href="images/fruit2.jpg">
+</head>
+<body>
+    <!-- ======================================================================= -->
+    <!-- FIXED NAVIGATION BAR - Sticky at top with professional design            -->
+    <!-- ======================================================================= -->
+    <header class="main-header" id="mainHeader" role="banner">
+        <div class="container nav-container">
+            <!-- Logo and Brand Name -->
+            <div class="logo-wrapper">
+                <a href="index.html" class="logo-link" aria-label="Suna Groceries & Fruits Home">
+                    <div class="logo-placeholder">
+                        <img src="images/suna-groceries.png" alt="Suna Groceries & Fruits Logo" class="logo-img" width="50" height="50">
+                    </div>
+                    <span class="brand-name">Suna Groceries & Fruits</span>
+                </a>
+            </div>
+            
+            <!-- Desktop Navigation Links -->
+            <nav class="nav-links" id="navLinks" role="navigation" aria-label="Main Navigation">
+                <ul>
+                    <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="fruits.html">Fruits</a></li>
+                    <li><a href="vegetables.html">Vegetables</a></li>
+                    <li><a href="groceries.html">Groceries</a></li>
+                    <li><a href="offers.html">Offers</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="delivery.html">Delivery</a></li>
+                </ul>
+            </nav>
+            
+            <!-- Right Side Icons -->
+            <div class="nav-icons">
+                <button class="icon-btn search-toggle" id="searchToggle" aria-label="Search products">
+                    <i class="fas fa-search"></i>
+                </button>
+                <a href="wishlist.html" class="icon-btn" aria-label="Wishlist">
+                    <i class="fas fa-heart"></i>
+                    <span class="badge" id="wishlistBadge">0</span>
+                </a>
+                <a href="cart.html" class="icon-btn" aria-label="Shopping Cart">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="badge" id="cartBadge">3</span>
+                </a>
+                <a href="account.html" class="icon-btn" aria-label="Customer Account">
+                    <i class="fas fa-user-circle"></i>
+                </a>
+                <a href="order-tracking.html" class="icon-btn" aria-label="Order Tracking">
+                    <i class="fas fa-truck"></i>
+                </a>
+                <!-- Hamburger Menu Button for Mobile -->
+                <button class="hamburger" id="hamburgerBtn" aria-label="Toggle Navigation Menu" aria-expanded="false">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Navigation Menu -->
+        <div class="mobile-menu" id="mobileMenu" role="navigation" aria-label="Mobile Navigation">
+            <div class="mobile-menu-inner">
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="fruits.html">Fruits</a></li>
+                    <li><a href="vegetables.html">Vegetables</a></li>
+                    <li><a href="groceries.html">Groceries</a></li>
+                    <li><a href="offers.html">Offers</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="delivery.html">Delivery</a></li>
+                    <li class="mobile-divider"></li>
+                    <li><a href="wishlist.html"><i class="fas fa-heart"></i> Wishlist</a></li>
+                    <li><a href="cart.html"><i class="fas fa-shopping-cart"></i> Cart</a></li>
+                    <li><a href="account.html"><i class="fas fa-user"></i> Account</a></li>
+                    <li><a href="order-tracking.html"><i class="fas fa-truck"></i> Track Order</a></li>
+                    <li><a href="login.html"><i class="fas fa-sign-in-alt"></i> Login</a></li>
+                    <li><a href="register.html"><i class="fas fa-user-plus"></i> Register</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- Search Overlay -->
+        <div class="search-overlay" id="searchOverlay">
+            <button class="search-close" id="searchClose" aria-label="Close Search">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="search-container">
+                <form action="shop.html" method="GET" role="search">
+                    <input type="text" placeholder="Search for fresh fruits, vegetables, groceries..." aria-label="Search products" id="searchInput">
+                    <button type="submit" aria-label="Submit search"><i class="fas fa-search"></i></button>
+                </form>
+                <div class="search-suggestions">
+                    <p>Popular searches:</p>
+                    <span class="suggestion-tag">Fresh fruits</span>
+                    <span class="suggestion-tag">Vegetables</span>
+                    <span class="suggestion-tag">Cereals</span>
+                    <span class="suggestion-tag">Dairy</span>
+                    <span class="suggestion-tag">Beverages</span>
+                </div>
+            </div>
+        </div>
+    </header>
+    
+    <!-- ======================================================================= -->
+    <!-- HERO SECTION - Full viewport slideshow with multimedia                  -->
+    <!-- ======================================================================= -->
+    <section class="hero-slider" id="heroSlider" aria-label="Featured promotions">
+        <!-- Slide 1 -->
+        <div class="slide active" data-slide="1" style="background-image: url('images/happy-customer.png');">
+            <div class="hero-overlay"></div>
+            <div class="hero-content container">
+                <div class="hero-text-wrapper">
+                    <span class="hero-badge">Fresh & Organic</span>
+                    <h1>Fresh Groceries & Fruits <br> Delivered to Your Doorstep</h1>
+                    <p>Farm-fresh quality, unbeatable prices, and reliable delivery — Suna Groceries & Fruits brings the best of Migori County to your home. Shop from a wide selection of fresh produce, groceries, and everyday essentials.</p>
+                    <div class="hero-btns">
+                        <a href="shop.html" class="btn btn-primary btn-with-icon">
+                            <i class="fas fa-shopping-bag"></i> Shop Now
+                        </a>
+                        <a href="offers.html" class="btn btn-secondary">
+                            <i class="fas fa-tag"></i> Today's Offers
+                        </a>
+                        <a href="#" class="btn btn-whatsapp" id="whatsappOrderBtn">
+                            <i class="fab fa-whatsapp"></i> Order via WhatsApp
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="5000">0</span>
+                        <span class="stat-label">Happy Customers</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="10000">0</span>
+                        <span class="stat-label">Orders Delivered</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="98">0</span>
+                        <span class="stat-label">Satisfaction Rate</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Slide 2 -->
+        <div class="slide" data-slide="2" style="background-image: url('images/fruit2.jpg');">
+            <div class="hero-overlay"></div>
+            <div class="hero-content container">
+                <div class="hero-text-wrapper">
+                    <span class="hero-badge">Farm Fresh</span>
+                    <h1>From Farm to Table <br> Quality You Can Trust</h1>
+                    <p>We source directly from local farmers in Migori County to bring you the freshest fruits and vegetables. Every product is carefully selected to ensure premium quality and taste.</p>
+                    <div class="hero-btns">
+                        <a href="shop.html" class="btn btn-primary btn-with-icon">
+                            <i class="fas fa-shopping-bag"></i> Explore Products
+                        </a>
+                        <a href="about.html" class="btn btn-secondary">
+                            <i class="fas fa-leaf"></i> Our Story
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Slide 3 - Video Slide -->
+        <div class="slide" data-slide="3">
+            <video autoplay muted loop playsinline preload="metadata" poster="images/veges.jpg">
+                <source src="videos/hero1.mp4" type="video/mp4">
+                <source src="videos/hero1.webm" type="video/webm">
+                Your browser does not support the video tag.
+            </video>
+            <div class="hero-overlay"></div>
+            <div class="hero-content container">
+                <div class="hero-text-wrapper">
+                    <span class="hero-badge">Convenience</span>
+                    <h1>Shop Anytime, Anywhere <br> Delivery Across Migori</h1>
+                    <p>Order from the comfort of your home and get your groceries delivered fresh to your doorstep. We serve all areas within Migori County with fast and reliable delivery.</p>
+                    <div class="hero-btns">
+                        <a href="delivery.html" class="btn btn-primary btn-with-icon">
+                            <i class="fas fa-truck"></i> Delivery Information
+                        </a>
+                        <a href="contact.html" class="btn btn-secondary">
+                            <i class="fas fa-headset"></i> Contact Us
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Slide Navigation Controls -->
+        <button class="slider-btn prev-slide" id="prevSlide" aria-label="Previous slide">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="slider-btn next-slide" id="nextSlide" aria-label="Next slide">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+        
+        <div class="slider-dots" id="sliderDots">
+            <span class="dot active" data-slide="1"></span>
+            <span class="dot" data-slide="2"></span>
+            <span class="dot" data-slide="3"></span>
+        </div>
+        
+        <div class="slider-progress" id="sliderProgress">
+            <div class="progress-bar"></div>
+        </div>
+    </section>
+    
+    <!-- ======================================================================= -->
+    <!-- FEATURED CATEGORIES SECTION                                             -->
+    <!-- ======================================================================= -->
+    <section class="section categories-section" aria-label="Product Categories">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-header-left">
+                    <span class="section-subtitle">Shop by Category</span>
+                    <h2 class="section-title">Featured Categories</h2>
+                </div>
+                <a href="categories.html" class="view-all-link">
+                    View All Categories <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+            
+            <div class="categories-grid">
+                <!-- Category Card 1: Fruits -->
+                <a href="fruits.html" class="category-card" style="background-image: linear-gradient(135deg, #2E7D32 0%, #43A047 100%);">
+                    <div class="category-icon">
+                        <i class="fas fa-apple-alt"></i>
+                    </div>
+                    <div class="category-content">
+                        <h3>Fresh Fruits</h3>
+                        <p>Seasonal & exotic fruits</p>
+                        <span class="category-count">45+ Products</span>
+                    </div>
+                    <div class="category-overlay">
+                        <span class="shop-now-btn">Shop Now <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </a>
+                
+                <!-- Category Card 2: Vegetables -->
+                <a href="vegetables.html" class="category-card" style="background-image: linear-gradient(135deg, #F57C00 0%, #FBC02D 100%);">
+                    <div class="category-icon">
+                        <i class="fas fa-carrot"></i>
+                    </div>
+                    <div class="category-content">
+                        <h3>Fresh Vegetables</h3>
+                        <p>Farm-fresh greens</p>
+                        <span class="category-count">38+ Products</span>
+                    </div>
+                    <div class="category-overlay">
+                        <span class="shop-now-btn">Shop Now <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </a>
+                
+                <!-- Category Card 3: Groceries -->
+                <a href="groceries.html" class="category-card" style="background-image: linear-gradient(135deg, #333333 0%, #666666 100%);">
+                    <div class="category-icon">
+                        <i class="fas fa-shopping-basket"></i>
+                    </div>
+                    <div class="category-content">
+                        <h3>Groceries</h3>
+                        <p>Everyday essentials</p>
+                        <span class="category-count">60+ Products</span>
+                    </div>
+                    <div class="category-overlay">
+                        <span class="shop-now-btn">Shop Now <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </a>
+                
+                <!-- Category Card 4: Cereals -->
+                <a href="cereals.html" class="category-card" style="background-image: linear-gradient(135deg, #795548 0%, #A1887F 100%);">
+                    <div class="category-icon">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                    <div class="category-content">
+                        <h3>Cereals & Grains</h3>
+                        <p>Healthy staples</p>
+                        <span class="category-count">25+ Products</span>
+                    </div>
+                    <div class="category-overlay">
+                        <span class="shop-now-btn">Shop Now <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </a>
+                
+                <!-- Category Card 5: Dairy -->
+                <a href="shop.html" class="category-card" style="background-image: linear-gradient(135deg, #1565C0 0%, #42A5F5 100%);">
+                    <div class="category-icon">
+                        <i class="fas fa-cheese"></i>
+                    </div>
+                    <div class="category-content">
+                        <h3>Dairy Products</h3>
+                        <p>Fresh milk & cheese</p>
+                        <span class="category-count">20+ Products</span>
+                    </div>
+                    <div class="category-overlay">
+                        <span class="shop-now-btn">Shop Now <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </a>
+                
+                <!-- Category Card 6: Beverages -->
+                <a href="beverages.html" class="category-card" style="background-image: linear-gradient(135deg, #E65100 0%, #FF9800 100%);">
+                    <div class="category-icon">
+                        <i class="fas fa-wine-bottle"></i>
+                    </div>
+                    <div class="category-content">
+                        <h3>Beverages</h3>
+                        <p>Drinks & refreshments</p>
+                        <span class="category-count">30+ Products</span>
+                    </div>
+                    <div class="category-overlay">
+                        <span class="shop-now-btn">Shop Now <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </a>
+                
+                <!-- Category Card 7: Household -->
+                <a href="shop.html" class="category-card" style="background-image: linear-gradient(135deg, #4A148C 0%, #7B1FA2 100%);">
+                    <div class="category-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <div class="category-content">
+                        <h3>Household Essentials</h3>
+                        <p>Cleaning & supplies</p>
+                        <span class="category-count">35+ Products</span>
+                    </div>
+                    <div class="category-overlay">
+                        <span class="shop-now-btn">Shop Now <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </a>
+                
+                <!-- Category Card 8: Cooking -->
+                <a href="shop.html" class="category-card" style="background-image: linear-gradient(135deg, #BF360C 0%, #E64A19 100%);">
+                    <div class="category-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <div class="category-content">
+                        <h3>Cooking Ingredients</h3>
+                        <p>Spices & condiments</p>
+                        <span class="category-count">28+ Products</span>
+                    </div>
+                    <div class="category-overlay">
+                        <span class="shop-now-btn">Shop Now <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </a>
+                
+                <!-- Category Card 9: Snacks -->
+                <a href="shop.html" class="category-card" style="background-image: linear-gradient(135deg, #F9A825 0%, #FDD835 100%);">
+                    <div class="category-icon">
+                        <i class="fas fa-candy-cane"></i>
+                    </div>
+                    <div class="category-content">
+                        <h3>Snacks & Treats</h3>
+                        <p>Delicious bites</p>
+                        <span class="category-count">22+ Products</span>
+                    </div>
+                    <div class="category-overlay">
+                        <span class="shop-now-btn">Shop Now <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </a>
+                
+                <!-- Category Card 10: Personal Care -->
+                <a href="shop.html" class="category-card" style="background-image: linear-gradient(135deg, #00897B 0%, #26A69A 100%);">
+                    <div class="category-icon">
+                        <i class="fas fa-spa"></i>
+                    </div>
+                    <div class="category-content">
+                        <h3>Personal Care</h3>
+                        <p>Health & beauty</p>
+                        <span class="category-count">18+ Products</span>
+                    </div>
+                    <div class="category-overlay">
+                        <span class="shop-now-btn">Shop Now <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ======================================================================= -->
+    <!-- FLASH DEALS / LIMITED TIME OFFERS SECTION                               -->
+    <!-- ======================================================================= -->
+    <section class="section flash-deals-section" aria-label="Flash Deals">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-header-left">
+                    <span class="section-subtitle">Limited Time Offers</span>
+                    <h2 class="section-title">Flash Deals</h2>
+                </div>
+                <div class="countdown-timer" id="flashDealTimer">
+                    <span class="countdown-label">Ends in:</span>
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="hours">00</span>
+                        <span class="countdown-label">h</span>
+                    </div>
+                    <span class="countdown-separator">:</span>
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="minutes">00</span>
+                        <span class="countdown-label">m</span>
+                    </div>
+                    <span class="countdown-separator">:</span>
+                    <div class="countdown-item">
+                        <span class="countdown-number" id="seconds">00</span>
+                        <span class="countdown-label">s</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="flash-deals-grid">
+                <!-- Flash Deal 1 -->
+                <div class="flash-deal-card">
+                    <div class="deal-badge">-30% OFF</div>
+                    <div class="deal-image">
+                        <img src="images/apple.jpg" alt="Fresh Red Apples" loading="lazy">
+                        <div class="deal-progress">
+                            <span class="deal-sold">120 sold</span>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 60%;"></div>
+                            </div>
+                            <span class="deal-remaining">80 remaining</span>
+                        </div>
+                    </div>
+                    <div class="deal-content">
+                        <h3>Fresh Red Apples</h3>
+                        <div class="deal-pricing">
+                            <span class="deal-original-price">KSh 600</span>
+                            <span class="deal-price">KSh 420</span>
+                            <span class="deal-percent">-30%</span>
+                        </div>
+                        <div class="deal-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(4.5)</span>
+                        </div>
+                        <div class="deal-actions">
+                            <button class="btn btn-primary btn-sm add-to-cart" data-product="Fresh Red Apples" data-price="420">
+                                <i class="fas fa-shopping-cart"></i> Add to Cart
+                            </button>
+                            <button class="btn btn-wishlist" aria-label="Add to wishlist">
+                                <i class="fas fa-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Flash Deal 2 -->
+                <div class="flash-deal-card">
+                    <div class="deal-badge">-25% OFF</div>
+                    <div class="deal-image">
+                        <img src="images/tomato.jpg" alt="Fresh Tomatoes" loading="lazy">
+                        <div class="deal-progress">
+                            <span class="deal-sold">85 sold</span>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 45%;"></div>
+                            </div>
+                            <span class="deal-remaining">115 remaining</span>
+                        </div>
+                    </div>
+                    <div class="deal-content">
+                        <h3>Fresh Tomatoes</h3>
+                        <div class="deal-pricing">
+                            <span class="deal-original-price">KSh 400</span>
+                            <span class="deal-price">KSh 300</span>
+                            <span class="deal-percent">-25%</span>
+                        </div>
+                        <div class="deal-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(5.0)</span>
+                        </div>
+                        <div class="deal-actions">
+                            <button class="btn btn-primary btn-sm add-to-cart" data-product="Fresh Tomatoes" data-price="300">
+                                <i class="fas fa-shopping-cart"></i> Add to Cart
+                            </button>
+                            <button class="btn btn-wishlist" aria-label="Add to wishlist">
+                                <i class="fas fa-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Flash Deal 3 -->
+                <div class="flash-deal-card">
+                    <div class="deal-badge">-40% OFF</div>
+                    <div class="deal-image">
+                        <img src="images/rice.jpg" alt="Premium Rice" loading="lazy">
+                        <div class="deal-progress">
+                            <span class="deal-sold">200 sold</span>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 80%;"></div>
+                            </div>
+                            <span class="deal-remaining">50 remaining</span>
+                        </div>
+                    </div>
+                    <div class="deal-content">
+                        <h3>Premium Rice 5kg</h3>
+                        <div class="deal-pricing">
+                            <span class="deal-original-price">KSh 1,200</span>
+                            <span class="deal-price">KSh 720</span>
+                            <span class="deal-percent">-40%</span>
+                        </div>
+                        <div class="deal-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(4.7)</span>
+                        </div>
+                        <div class="deal-actions">
+                            <button class="btn btn-primary btn-sm add-to-cart" data-product="Premium Rice 5kg" data-price="720">
+                                <i class="fas fa-shopping-cart"></i> Add to Cart
+                            </button>
+                            <button class="btn btn-wishlist" aria-label="Add to wishlist">
+                                <i class="fas fa-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Flash Deal 4 -->
+                <div class="flash-deal-card">
+                    <div class="deal-badge">-20% OFF</div>
+                    <div class="deal-image">
+                        <img src="images/fruit1.jpg" alt="Sweet Oranges" loading="lazy">
+                        <div class="deal-progress">
+                            <span class="deal-sold">65 sold</span>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 30%;"></div>
+                            </div>
+                            <span class="deal-remaining">135 remaining</span>
+                        </div>
+                    </div>
+                    <div class="deal-content">
+                        <h3>Sweet Oranges (1kg)</h3>
+                        <div class="deal-pricing">
+                            <span class="deal-original-price">KSh 350</span>
+                            <span class="deal-price">KSh 280</span>
+                            <span class="deal-percent">-20%</span>
+                        </div>
+                        <div class="deal-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(4.9)</span>
+                        </div>
+                        <div class="deal-actions">
+                            <button class="btn btn-primary btn-sm add-to-cart" data-product="Sweet Oranges" data-price="280">
+                                <i class="fas fa-shopping-cart"></i> Add to Cart
+                            </button>
+                            <button class="btn btn-wishlist" aria-label="Add to wishlist">
+                                <i class="fas fa-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ======================================================================= -->
+    <!-- BEST SELLERS SECTION                                                    -->
+    <!-- ======================================================================= -->
+    <section class="section best-sellers-section" aria-label="Best Sellers">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-header-left">
+                    <span class="section-subtitle">Top Rated</span>
+                    <h2 class="section-title">Best Sellers</h2>
+                </div>
+                <a href="shop.html" class="view-all-link">
+                    View All <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+            
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/banana.jpg" alt="Fresh Bananas" loading="lazy">
+                        <button class="product-wishlist" aria-label="Add to wishlist">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <span class="product-badge">Best Seller</span>
+                        <div class="product-quick-view">
+                            <button class="quick-view-btn" data-product="Fresh Bananas">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(4.9)</span>
+                        </div>
+                        <h3 class="product-title">Fresh Bananas (1 bunch)</h3>
+                        <div class="product-price">
+                            <span class="current-price">KSh 250</span>
+                            <span class="original-price">KSh 300</span>
+                        </div>
+                        <div class="product-actions">
+                            <div class="quantity-selector">
+                                <button class="qty-btn minus" aria-label="Decrease quantity">-</button>
+                                <input type="number" class="qty-input" value="1" min="1" max="10" step="1">
+                                <button class="qty-btn plus" aria-label="Increase quantity">+</button>
+                            </div>
+                            <button class="btn btn-primary btn-sm add-to-cart" data-product="Fresh Bananas" data-price="250">
+                                <i class="fas fa-shopping-cart"></i> Add
+                            </button>
+                            <button class="btn btn-success btn-sm buy-now" data-product="Fresh Bananas" data-price="250">
+                                <i class="fas fa-bolt"></i> Buy Now
+                            </button>
+                        </div>
+                        <div class="product-stock">
+                            <span class="in-stock"><i class="fas fa-check-circle"></i> In Stock</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/cabbage.jpg" alt="Fresh Cabbage" loading="lazy">
+                        <button class="product-wishlist" aria-label="Add to wishlist">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <span class="product-badge discount">15% OFF</span>
+                        <div class="product-quick-view">
+                            <button class="quick-view-btn" data-product="Fresh Cabbage">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(4.6)</span>
+                        </div>
+                        <h3 class="product-title">Fresh Cabbage (1 head)</h3>
+                        <div class="product-price">
+                            <span class="current-price">KSh 170</span>
+                            <span class="original-price">KSh 200</span>
+                        </div>
+                        <div class="product-actions">
+                            <div class="quantity-selector">
+                                <button class="qty-btn minus" aria-label="Decrease quantity">-</button>
+                                <input type="number" class="qty-input" value="1" min="1" max="10" step="1">
+                                <button class="qty-btn plus" aria-label="Increase quantity">+</button>
+                            </div>
+                            <button class="btn btn-primary btn-sm add-to-cart" data-product="Fresh Cabbage" data-price="170">
+                                <i class="fas fa-shopping-cart"></i> Add
+                            </button>
+                            <button class="btn btn-success btn-sm buy-now" data-product="Fresh Cabbage" data-price="170">
+                                <i class="fas fa-bolt"></i> Buy Now
+                            </button>
+                        </div>
+                        <div class="product-stock">
+                            <span class="in-stock"><i class="fas fa-check-circle"></i> In Stock</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/flour.jpg" alt="Maize Flour" loading="lazy">
+                        <button class="product-wishlist" aria-label="Add to wishlist">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <span class="product-badge">Popular</span>
+                        <div class="product-quick-view">
+                            <button class="quick-view-btn" data-product="Maize Flour">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <h3 class="product-title">Maize Flour (2kg)</h3>
+                        <div class="product-price">
+                            <span class="current-price">KSh 320</span>
+                            <span class="original-price">KSh 350</span>
+                        </div>
+                        <div class="product-actions">
+                            <div class="quantity-selector">
+                                <button class="qty-btn minus" aria-label="Decrease quantity">-</button>
+                                <input type="number" class="qty-input" value="1" min="1" max="10" step="1">
+                                <button class="qty-btn plus" aria-label="Increase quantity">+</button>
+                            </div>
+                            <button class="btn btn-primary btn-sm add-to-cart" data-product="Maize Flour" data-price="320">
+                                <i class="fas fa-shopping-cart"></i> Add
+                            </button>
+                            <button class="btn btn-success btn-sm buy-now" data-product="Maize Flour" data-price="320">
+                                <i class="fas fa-bolt"></i> Buy Now
+                            </button>
+                        </div>
+                        <div class="product-stock">
+                            <span class="in-stock"><i class="fas fa-check-circle"></i> In Stock</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/milk.jpg" alt="Fresh Milk" loading="lazy">
+                        <button class="product-wishlist" aria-label="Add to wishlist">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <span class="product-badge discount">10% OFF</span>
+                        <div class="product-quick-view">
+                            <button class="quick-view-btn" data-product="Fresh Milk">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(5.0)</span>
+                        </div>
+                        <h3 class="product-title">Fresh Milk (1L)</h3>
+                        <div class="product-price">
+                            <span class="current-price">KSh 135</span>
+                            <span class="original-price">KSh 150</span>
+                        </div>
+                        <div class="product-actions">
+                            <div class="quantity-selector">
+                                <button class="qty-btn minus" aria-label="Decrease quantity">-</button>
+                                <input type="number" class="qty-input" value="1" min="1" max="10" step="1">
+                                <button class="qty-btn plus" aria-label="Increase quantity">+</button>
+                            </div>
+                            <button class="btn btn-primary btn-sm add-to-cart" data-product="Fresh Milk" data-price="135">
+                                <i class="fas fa-shopping-cart"></i> Add
+                            </button>
+                            <button class="btn btn-success btn-sm buy-now" data-product="Fresh Milk" data-price="135">
+                                <i class="fas fa-bolt"></i> Buy Now
+                            </button>
+                        </div>
+                        <div class="product-stock">
+                            <span class="in-stock"><i class="fas fa-check-circle"></i> In Stock</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ======================================================================= -->
+    <!-- PROMOTIONAL BANNER                                                     -->
+    <!-- ======================================================================= -->
+    <section class="section promo-banner-section" aria-label="Promotional Banner">
+        <div class="container">
+            <div class="promo-banner" style="background-image: linear-gradient(135deg, #2E7D32 0%, #43A047 50%, #FBC02D 100%);">
+                <div class="promo-content">
+                    <span class="promo-tag">Special Offer</span>
+                    <h2>Get 20% Off Your First Order</h2>
+                    <p>Sign up today and enjoy a 20% discount on your first purchase. Use code: <strong>SUNA20</strong></p>
+                    <div class="promo-actions">
+                        <a href="register.html" class="btn btn-light btn-lg">Sign Up Now</a>
+                        <a href="shop.html" class="btn btn-outline-light btn-lg">Shop Now</a>
+                    </div>
+                </div>
+                <div class="promo-image">
+                    <img src="images/promotion.png" alt="Fresh groceries basket" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ======================================================================= -->
+    <!-- WHY CHOOSE US SECTION                                                  -->
+    <!-- ======================================================================= -->
+    <section class="section why-choose-section" aria-label="Why Choose Us">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">Why Suna Groceries</span>
+                <h2 class="section-title">Why Choose Us</h2>
+                <p class="section-description">We are committed to providing the best grocery shopping experience in Migori County</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon" style="background-color: #2E7D32;">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Fresh Products</h3>
+                    <p>We source directly from local farmers to ensure the freshest fruits, vegetables, and groceries.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon" style="background-color: #F57C00;">
+                        <i class="fas fa-tag"></i>
+                    </div>
+                    <h3>Competitive Prices</h3>
+                    <p>We offer the best prices in Migori County without compromising on quality.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon" style="background-color: #1565C0;">
+                        <i class="fas fa-lock"></i>
+                    </div>
+                    <h3>Secure Payments</h3>
+                    <p>Pay securely using M-Pesa, Airtel Money, Visa, Mastercard, or Bank Transfer.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon" style="background-color: #FBC02D;">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>Same-Day Delivery</h3>
+                    <p>We deliver fresh products to your doorstep within the same day across Migori County.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon" style="background-color: #D32F2F;">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>Excellent Support</h3>
+                    <p>Our customer service team is available 24/7 to assist you with any queries.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon" style="background-color: #795548;">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Locally Sourced</h3>
+                    <p>Supporting local farmers and suppliers from Migori County and surrounding areas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ======================================================================= -->
+    <!-- DELIVERY PROCESS SECTION                                               -->
+    <!-- ======================================================================= -->
+    <section class="section delivery-process-section" aria-label="Delivery Process">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">How It Works</span>
+                <h2 class="section-title">Delivery Process</h2>
+                <p class="section-description">Get your groceries delivered in four simple steps</p>
+            </div>
+            
+            <div class="process-steps">
+                <div class="step-item">
+                    <div class="step-number">1</div>
+                    <div class="step-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <h3>Browse & Select</h3>
+                    <p>Browse through our wide selection of fresh products and add items to your cart.</p>
+                </div>
+                
+                <div class="step-arrow">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+                
+                <div class="step-item">
+                    <div class="step-number">2</div>
+                    <div class="step-icon">
+                        <i class="fas fa-credit-card"></i>
+                    </div>
+                    <h3>Checkout & Pay</h3>
+                    <p>Review your cart, enter delivery details, and complete payment securely.</p>
+                </div>
+                
+                <div class="step-arrow">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+                
+                <div class="step-item">
+                    <div class="step-number">3</div>
+                    <div class="step-icon">
+                        <i class="fas fa-box"></i>
+                    </div>
+                    <h3>Order Processing</h3>
+                    <p>We carefully pack your order and prepare it for delivery.</p>
+                </div>
+                
+                <div class="step-arrow">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+                
+                <div class="step-item">
+                    <div class="step-number">4</div>
+                    <div class="step-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Delivered to You</h3>
+                    <p>Your groceries arrive fresh at your doorstep. Enjoy!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ======================================================================= -->
+    <!-- CUSTOMER TESTIMONIALS SECTION                                          -->
+    <!-- ======================================================================= -->
+    <section class="section testimonials-section" aria-label="Customer Testimonials">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">Testimonials</span>
+                <h2 class="section-title">What Our Customers Say</h2>
+                <p class="section-description">Real reviews from our satisfied customers in Migori County</p>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">
+                            <img src="images/avatar1.jpg" alt="Customer avatar" loading="lazy">
+                        </div>
+                        <div class="testimonial-user">
+                            <h4>Mary Akinyi</h4>
+                            <span>Migori Town</span>
+                        </div>
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="testimonial-body">
+                        <p>"Suna Groceries & Fruits is my go-to for fresh produce. The fruits are always ripe and delicious. Their delivery is fast and reliable. I highly recommend them to everyone in Migori!"</p>
+                    </div>
+                    <div class="testimonial-footer">
+                        <span><i class="fas fa-check-circle" style="color: #2E7D32;"></i> Verified Purchase</span>
+                        <span><i class="far fa-calendar-alt"></i> 2 days ago</span>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">
+                            <img src="images/avatar2.jpg" alt="Customer avatar" loading="lazy">
+                        </div>
+                        <div class="testimonial-user">
+                            <h4>John Otieno</h4>
+                            <span>Rongo</span>
+                        </div>
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="testimonial-body">
+                        <p>"The quality of groceries from Suna is unmatched. I love the variety and the prices are very competitive. Their customer service is excellent. Keep up the great work!"</p>
+                    </div>
+                    <div class="testimonial-footer">
+                        <span><i class="fas fa-check-circle" style="color: #2E7D32;"></i> Verified Purchase</span>
+                        <span><i class="far fa-calendar-alt"></i> 5 days ago</span>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">
+                            <img src="images/avatar3.jpg" alt="Customer avatar" loading="lazy">
+                        </div>
+                        <div class="testimonial-user">
+                            <h4>Grace Wanjiru</h4>
+                            <span>Awendo</span>
+                        </div>
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+                    <div class="testimonial-body">
+                        <p>"I've been ordering from Suna Groceries for months now. The vegetables are always fresh and the delivery is always on time. They have made my life so much easier!"</p>
+                    </div>
+                    <div class="testimonial-footer">
+                        <span><i class="fas fa-check-circle" style="color: #2E7D32;"></i> Verified Purchase</span>
+                        <span><i class="far fa-calendar-alt"></i> 1 week ago</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ======================================================================= -->
+    <!-- PARTNER FARMERS SECTION                                                -->
+    <!-- ======================================================================= -->
+    <section class="section partners-section" aria-label="Our Partner Farmers">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">Our Partners</span>
+                <h2 class="section-title">Trusted Partner Farmers</h2>
+                <p class="section-description">We work directly with local farmers to bring you the freshest produce</p>
+            </div>
+            
+            <div class="partners-grid">
+                <div class="partner-item">
+                    <div class="partner-logo">
+                        <img src="images/partner1.png" alt="Farm Fresh Produce" loading="lazy">
+                    </div>
+                    <p>Farm Fresh Produce</p>
+                </div>
+                
+                <div class="partner-item">
+                    <div class="partner-logo">
+                        <img src="images/partner2.png" alt="Green Valley Farms" loading="lazy">
+                    </div>
+                    <p>Green Valley Farms</p>
+                </div>
+                
+                <div class="partner-item">
+                    <div class="partner-logo">
+                        <img src="images/partner3.png" alt="Organic Harvest" loading="lazy">
+                    </div>
+                    <p>Organic Harvest</p>
+                </div>
+                
+                <div class="partner-item">
+                    <div class="partner-logo">
+                        <img src="images/partner4.png" alt="Sunrise Dairies" loading="lazy">
+                    </div>
+                    <p>Sunrise Dairies</p>
+                </div>
+                
+                <div class="partner-item">
+                    <div class="partner-logo">
+                        <img src="images/partner5.png" alt="Migori Cereals" loading="lazy">
+                    </div>
+                    <p>Migori Cereals</p>
+                </div>
+                
+                <div class="partner-item">
+                    <div class="partner-logo">
+                        <img src="images/partner6.png" alt="Fresh Pick Farms" loading="lazy">
+                    </div>
+                    <p>Fresh Pick Farms</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ======================================================================= -->
+    <!-- NEWSLETTER SUBSCRIPTION SECTION                                        -->
+    <!-- ======================================================================= -->
+    <section class="section newsletter-section" aria-label="Newsletter Subscription">
+        <div class="container">
+            <div class="newsletter-wrapper" style="background-image: linear-gradient(135deg, #2E7D32 0%, #43A047 100%);">
+                <div class="newsletter-content">
+                    <div class="newsletter-icon">
+                        <i class="fas fa-envelope-open-text"></i>
+                    </div>
+                    <h2>Subscribe to Our Newsletter</h2>
+                    <p>Get updates on new products, special offers, and healthy living tips delivered to your inbox.</p>
+                    
+                    <form class="newsletter-form" id="newsletterForm" novalidate>
+                        <div class="form-group">
+                            <input type="email" id="newsletterEmail" placeholder="Enter your email address" required aria-label="Email address">
+                            <button type="submit" class="btn btn-light btn-lg">Subscribe</button>
+                        </div>
+                        <div class="form-feedback" id="newsletterFeedback"></div>
+                        <div class="form-check">
+                            <input type="checkbox" id="newsletterConsent" required>
+                            <label for="newsletterConsent">I agree to receive promotional emails and accept the <a href="privacy-policy.html">Privacy Policy</a></label>
+                        </div>
+                    </form>
+                    
+                    <div class="newsletter-benefits">
+                        <span><i class="fas fa-check-circle"></i> 10% off first order</span>
+                        <span><i class="fas fa-check-circle"></i> Exclusive deals</span>
+                        <span><i class="fas fa-check-circle"></i> Healthy recipes</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ======================================================================= -->
+    <!-- FOOTER SECTION - Comprehensive and professional                         -->
+    <!-- ======================================================================= -->
+    <footer class="main-footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Footer Column 1: About -->
+                <div class="footer-col">
+                    <div class="footer-logo-wrapper">
+                        <div class="footer-logo">
+                            <img src="images/logo.png" alt="Suna Groceries & Fruits" loading="lazy">
+                        </div>
+                        <span class="footer-brand">Suna Groceries & Fruits</span>
+                    </div>
+                    <p class="footer-about">Your trusted neighborhood grocery store in Suna, Migori Town. We deliver fresh, high-quality products with exceptional service.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Footer Column 2: Quick Links -->
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="delivery.html">Delivery Information</a></li>
+                        <li><a href="offers.html">Special Offers</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Footer Column 3: Categories -->
+                <div class="footer-col">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="fruits.html">Fresh Fruits</a></li>
+                        <li><a href="vegetables.html">Vegetables</a></li>
+                        <li><a href="groceries.html">Groceries</a></li>
+                        <li><a href="cereals.html">Cereals & Grains</a></li>
+                        <li><a href="beverages.html">Beverages</a></li>
+                        <li><a href="shop.html">All Products</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Footer Column 4: Customer Service -->
+                <div class="footer-col">
+                    <h3>Customer Service</h3>
+                    <ul>
+                        <li><a href="account.html">My Account</a></li>
+                        <li><a href="orders.html">Order History</a></li>
+                        <li><a href="order-tracking.html">Track Order</a></li>
+                        <li><a href="wishlist.html">Wishlist</a></li>
+                        <li><a href="cart.html">Shopping Cart</a></li>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Footer Column 5: Contact -->
+                <div class="footer-col">
+                    <h3>Contact Information</h3>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> Suna, Migori Town, Migori County, Kenya</li>
+                        <li><i class="fas fa-phone"></i> +254 712 345 678</li>
+                        <li><i class="fas fa-phone"></i> +254 723 456 789</li>
+                        <li><i class="fas fa-envelope"></i> info@sunagroceries.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Sat: 7:00 AM - 9:00 PM<br>Sun: 8:00 AM - 6:00 PM</li>
+                    </ul>
+                </div>
+                
+                <!-- Footer Column 6: Payment & Apps -->
+                <div class="footer-col">
+                    <h3>Accepted Payments</h3>
+                    <div class="payment-methods">
+                        <i class="fab fa-cc-visa" title="Visa"></i>
+                        <i class="fab fa-cc-mastercard" title="Mastercard"></i>
+                        <i class="fas fa-mobile-alt" title="M-Pesa"></i>
+                        <i class="fas fa-mobile-alt" title="Airtel Money"></i>
+                        <i class="fas fa-university" title="Bank Transfer"></i>
+                        <i class="fas fa-money-bill-wave" title="Cash on Delivery"></i>
+                    </div>
+                    
+                    <div class="delivery-partners">
+                        <h4>Delivery Partners</h4>
+                        <div class="delivery-icons">
+                            <i class="fas fa-truck" title="Fast Delivery"></i>
+                            <i class="fas fa-motorcycle" title="Boda Delivery"></i>
+                            <i class="fas fa-shipping-fast" title="Express Shipping"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="app-download">
+                        <h4>Download Our App</h4>
+                        <div class="app-buttons">
+                            <a href="#" class="app-btn"><i class="fab fa-apple"></i> App Store</a>
+                            <a href="#" class="app-btn"><i class="fab fa-google-play"></i> Google Play</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <p>&copy; 2026 Suna Groceries & Fruits. All rights reserved. | <a href="privacy-policy.html">Privacy Policy</a> | <a href="terms.html">Terms of Service</a></p>
+                </div>
+                <div class="footer-location">
+                    <p><i class="fas fa-map-pin"></i> Serving Migori County and beyond</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- ======================================================================= -->
+    <!-- FLOATING WHATSAPP BUTTON                                               -->
+    <!-- ======================================================================= -->
+    <a href="#" class="floating-whatsapp" id="floatingWhatsApp" aria-label="Contact us on WhatsApp" target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-tooltip">Chat with us</span>
+    </a>
+    
+    <!-- ======================================================================= -->
+    <!-- BACK TO TOP BUTTON                                                     -->
+    <!-- ======================================================================= -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+    
+    <!-- ======================================================================= -->
+    <!-- LOADING OVERLAY                                                        -->
+    <!-- ======================================================================= -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="spinner-container">
+            <div class="spinner"></div>
+            <p>Loading...</p>
+        </div>
+    </div>
+    
+    <!-- ======================================================================= -->
+    <!-- TOAST NOTIFICATION                                                      -->
+    <!-- ======================================================================= -->
+    <div class="toast-notification" id="toastNotification" role="alert">
+        <div class="toast-icon">
+            <i class="fas fa-check-circle"></i>
+        </div>
+        <div class="toast-message" id="toastMessage">Item added to cart!</div>
+        <button class="toast-close" id="toastClose" aria-label="Close notification">
+            <i class="fas fa-times"></i>
+        </button>
+    </div>
+    
+    <!-- ======================================================================= -->
+    <!-- SHOPPING CART STICKY INDICATOR                                         -->
+    <!-- ======================================================================= -->
+    <div class="cart-indicator" id="cartIndicator">
+        <a href="cart.html">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="cart-count" id="cartCount">3</span>
+        </a>
+    </div>
+    
+    <!-- ======================================================================= -->
+    <!-- JAVASCRIPT - Main script file                                          -->
+    <!-- ======================================================================= -->
+    <script src="js/script.js" defer></script>
+</body>
+</html>

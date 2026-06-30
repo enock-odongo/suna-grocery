@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta name="description" content="Delivery information for Suna Groceries & Fruits. Fast and reliable delivery in Migori County.">
+    <meta name="keywords" content="delivery, delivery information, shipping, delivery zones, Migori, Kenya">
+    <meta name="author" content="Suna Groceries & Fruits">
+    <meta property="og:title" content="Delivery Information - Suna Groceries & Fruits">
+    <meta property="og:description" content="Fast and reliable delivery in Migori County and beyond.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://sunagroceries.com/delivery.html">
+    <meta name="theme-color" content="#2E7D32">
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    <title>Delivery Information - Suna Groceries & Fruits</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="main-header" id="mainHeader" role="banner">
+        <div class="container nav-container">
+            <div class="logo-wrapper">
+                <a href="index.html" class="logo-link" aria-label="Suna Groceries & Fruits Home">
+                    <div class="logo-placeholder"><img src="images/logo.png" alt="Suna Groceries & Fruits Logo" class="logo-img" width="50" height="50"></div>
+                    <span class="brand-name">Suna Groceries & Fruits</span>
+                </a>
+            </div>
+            <nav class="nav-links" id="navLinks" role="navigation" aria-label="Main Navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="fruits.html">Fruits</a></li>
+                    <li><a href="vegetables.html">Vegetables</a></li>
+                    <li><a href="groceries.html">Groceries</a></li>
+                    <li><a href="offers.html">Offers</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="delivery.html" class="active" aria-current="page">Delivery</a></li>
+                </ul>
+            </nav>
+            <div class="nav-icons">
+                <button class="icon-btn search-toggle" id="searchToggle" aria-label="Search products"><i class="fas fa-search"></i></button>
+                <a href="wishlist.html" class="icon-btn" aria-label="Wishlist"><i class="fas fa-heart"></i><span class="badge" id="wishlistBadge">0</span></a>
+                <a href="cart.html" class="icon-btn" aria-label="Shopping Cart"><i class="fas fa-shopping-cart"></i><span class="badge" id="cartBadge">3</span></a>
+                <a href="account.html" class="icon-btn" aria-label="Customer Account"><i class="fas fa-user-circle"></i></a>
+                <a href="order-tracking.html" class="icon-btn" aria-label="Order Tracking"><i class="fas fa-truck"></i></a>
+                <button class="hamburger" id="hamburgerBtn" aria-label="Toggle Navigation Menu" aria-expanded="false">
+                    <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+                </button>
+            </div>
+        </div>
+        <div class="mobile-menu" id="mobileMenu" role="navigation" aria-label="Mobile Navigation">
+            <div class="mobile-menu-inner">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="fruits.html">Fruits</a></li>
+                    <li><a href="vegetables.html">Vegetables</a></li>
+                    <li><a href="groceries.html">Groceries</a></li>
+                    <li><a href="offers.html">Offers</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="delivery.html" class="active">Delivery</a></li>
+                    <li class="mobile-divider"></li>
+                    <li><a href="wishlist.html"><i class="fas fa-heart"></i> Wishlist</a></li>
+                    <li><a href="cart.html"><i class="fas fa-shopping-cart"></i> Cart</a></li>
+                    <li><a href="account.html"><i class="fas fa-user"></i> Account</a></li>
+                    <li><a href="order-tracking.html"><i class="fas fa-truck"></i> Track Order</a></li>
+                    <li><a href="login.html"><i class="fas fa-sign-in-alt"></i> Login</a></li>
+                    <li><a href="register.html"><i class="fas fa-user-plus"></i> Register</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="search-overlay" id="searchOverlay">
+            <button class="search-close" id="searchClose" aria-label="Close Search"><i class="fas fa-times"></i></button>
+            <div class="search-container">
+                <form action="shop.html" method="GET" role="search">
+                    <input type="text" placeholder="Search for products..." aria-label="Search products" id="searchInput">
+                    <button type="submit" aria-label="Submit search"><i class="fas fa-search"></i></button>
+                </form>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-header" style="background-image: linear-gradient(135deg, #2E7D32 0%, #43A047 100%);">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span class="separator"><i class="fas fa-chevron-right"></i></span>
+                <span class="current">Delivery Information</span>
+            </div>
+            <h1 class="page-title">Delivery Information</h1>
+            <p class="page-description">Fast, reliable, and fresh delivery across Migori County and beyond</p>
+        </div>
+    </section>
+
+    <section class="section" aria-label="Delivery Overview">
+        <div class="container">
+            <div class="delivery-content">
+                <div class="delivery-intro">
+                    <h2>We Deliver Freshness to Your Doorstep</h2>
+                    <p>At Suna Groceries & Fruits, we understand the importance of fresh produce and timely delivery. Our delivery service is designed to bring the best of Migori County's fresh groceries right to your doorstep with speed and care.</p>
+                </div>
+
+                <div class="delivery-features">
+                    <div class="delivery-feature">
+                        <i class="fas fa-bolt"></i>
+                        <h3>Same-Day Delivery</h3>
+                        <p>Order before 2:00 PM and get your groceries delivered the same day within Migori Town and surrounding areas.</p>
+                    </div>
+                    <div class="delivery-feature">
+                        <i class="fas fa-leaf"></i>
+                        <h3>Freshness Guaranteed</h3>
+                        <p>Our produce is sourced fresh daily from local farms and delivered with care to maintain quality and freshness.</p>
+                    </div>
+                    <div class="delivery-feature">
+                        <i class="fas fa-truck"></i>
+                        <h3>Flexible Delivery</h3>
+                        <p>Choose your preferred delivery date and time slot that works best for your schedule.</p>
+                    </div>
+                    <div class="delivery-feature">
+                        <i class="fas fa-map-marked-alt"></i>
+                        <h3>Wide Coverage</h3>
+                        <p>We deliver to all areas within Migori County, with expansion plans for the entire Kenya.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background: var(--color-light-gray);" aria-label="Delivery Zones">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">Coverage Areas</span>
+                <h2 class="section-title">Delivery Zones</h2>
+                <p class="section-description">We currently deliver to the following areas within Migori County</p>
+            </div>
+
+            <div class="zones-grid">
+                <div class="zone-card">
+                    <div class="zone-icon"><i class="fas fa-city"></i></div>
+                    <h3>Migori Town</h3>
+                    <p>All areas within Migori Town including Suna, Central, and surrounding estates.</p>
+                    <span class="zone-status">Same-Day Delivery</span>
+                </div>
+                <div class="zone-card">
+                    <div class="zone-icon"><i class="fas fa-village"></i></div>
+                    <h3>Rongo</h3>
+                    <p>Delivery available to Rongo Town and nearby villages.</p>
+                    <span class="zone-status">Next-Day Delivery</span>
+                </div>
+                <div class="zone-card">
+                    <div class="zone-icon"><i class="fas fa-village"></i></div>
+                    <h3>Awendo</h3>
+                    <p>Delivery available to Awendo Town and surrounding areas.</p>
+                    <span class="zone-status">Next-Day Delivery</span>
+                </div>
+                <div class="zone-card">
+                    <div class="zone-icon"><i class="fas fa-village"></i></div>
+                    <h3>Uriri</h3>
+                    <p>Delivery available to Uriri and nearby communities.</p>
+                    <span class="zone-status">Next-Day Delivery</span>
+                </div>
+                <div class="zone-card">
+                    <div class="zone-icon"><i class="fas fa-village"></i></div>
+                    <h3>Nyatike</h3>
+                    <p>Delivery available to Nyatike and surrounding areas.</p>
+                    <span class="zone-status">2-3 Days Delivery</span>
+                </div>
+                <div class="zone-card">
+                    <div class="zone-icon"><i class="fas fa-village"></i></div>
+                    <h3>Kuria East & West</h3>
+                    <p>Delivery available to Kuria regions with extended delivery times.</p>
+                    <span class="zone-status">3-4 Days Delivery</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" aria-label="Delivery Policies">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">Policies</span>
+                <h2 class="section-title">Delivery Policies</h2>
+            </div>
+
+            <div class="policies-grid">
+                <div class="policy-card">
+                    <h3><i class="fas fa-clock"></i> Delivery Hours</h3>
+                    <ul>
+                        <li>Monday - Saturday: 7:00 AM - 9:00 PM</li>
+                        <li>Sunday: 8:00 AM - 6:00 PM</li>
+                        <li>Orders placed after 2:00 PM delivered next day</li>
+                    </ul>
+                </div>
+                <div class="policy-card">
+                    <h3><i class="fas fa-tag"></i> Delivery Fees</h3>
+                    <ul>
+                        <li>Orders over KSh 2,000: Free delivery</li>
+                        <li>Orders under KSh 2,000: KSh 200 delivery fee</li>
+                        <li>Express delivery: Additional KSh 500</li>
+                    </ul>
+                </div>
+                <div class="policy-card">
+                    <h3><i class="fas fa-check-circle"></i> Delivery Confirmation</h3>
+                    <ul>
+                        <li>SMS notification upon dispatch</li>
+                        <li>Email confirmation with tracking link</li>
+                        <li>Phone call from delivery rider</li>
+                    </ul>
+                </div>
+                <div class="policy-card">
+                    <h3><i class="fas fa-undo-alt"></i> Returns & Refunds</h3>
+                    <ul>
+                        <li>Quality guarantee on all products</li>
+                        <li>Full refund if not satisfied</li>
+                        <li>Contact us within 24 hours of delivery</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo-wrapper">
+                        <div class="footer-logo"><img src="images/logo.png" alt="Suna Groceries & Fruits" loading="lazy"></div>
+                        <span class="footer-brand">Suna Groceries & Fruits</span>
+                    </div>
+                    <p class="footer-about">Your trusted neighborhood grocery store in Suna, Migori Town.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="delivery.html">Delivery Information</a></li>
+                        <li><a href="offers.html">Special Offers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="fruits.html">Fresh Fruits</a></li>
+                        <li><a href="vegetables.html">Vegetables</a></li>
+                        <li><a href="groceries.html">Groceries</a></li>
+                        <li><a href="cereals.html">Cereals & Grains</a></li>
+                        <li><a href="beverages.html">Beverages</a></li>
+                        <li><a href="shop.html">All Products</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Customer Service</h3>
+                    <ul>
+                        <li><a href="account.html">My Account</a></li>
+                        <li><a href="orders.html">Order History</a></li>
+                        <li><a href="order-tracking.html">Track Order</a></li>
+                        <li><a href="wishlist.html">Wishlist</a></li>
+                        <li><a href="cart.html">Shopping Cart</a></li>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Information</h3>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> Suna, Migori Town, Migori County, Kenya</li>
+                        <li><i class="fas fa-phone"></i> +254 712 345 678</li>
+                        <li><i class="fas fa-envelope"></i> info@sunagroceries.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Sat: 7:00 AM - 9:00 PM<br>Sun: 8:00 AM - 6:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <p>&copy; 2026 Suna Groceries & Fruits. All rights reserved. | <a href="privacy-policy.html">Privacy Policy</a> | <a href="terms.html">Terms of Service</a></p>
+                </div>
+                <div class="footer-location">
+                    <p><i class="fas fa-map-pin"></i> Serving Migori County and beyond</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#" class="floating-whatsapp" id="floatingWhatsApp" aria-label="Contact us on WhatsApp" target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-tooltip">Chat with us</span>
+    </a>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <div class="toast-notification" id="toastNotification" role="alert">
+        <div class="toast-icon"><i class="fas fa-check-circle"></i></div>
+        <div class="toast-message" id="toastMessage">Thank you for your interest!</div>
+        <button class="toast-close" id="toastClose" aria-label="Close notification"><i class="fas fa-times"></i></button>
+    </div>
+
+    <div class="cart-indicator" id="cartIndicator">
+        <a href="cart.html">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="cart-count" id="cartCount">3</span>
+        </a>
+    </div>
+
+    <script src="js/script.js" defer></script>
+</body>
+</html>

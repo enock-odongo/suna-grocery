@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta name="description" content="Your order history at Suna Groceries & Fruits. View all your past orders.">
+    <meta name="keywords" content="order history, past orders, order details, grocery orders, Migori, Kenya">
+    <meta name="author" content="Suna Groceries & Fruits">
+    <meta property="og:title" content="Order History - Suna Groceries & Fruits">
+    <meta property="og:description" content="View your complete order history.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://sunagroceries.com/orders.html">
+    <meta name="theme-color" content="#2E7D32">
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    <title>Order History - Suna Groceries & Fruits</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="main-header" id="mainHeader" role="banner">
+        <div class="container nav-container">
+            <div class="logo-wrapper">
+                <a href="index.html" class="logo-link" aria-label="Suna Groceries & Fruits Home">
+                    <div class="logo-placeholder"><img src="images/logo.png" alt="Suna Groceries & Fruits Logo" class="logo-img" width="50" height="50"></div>
+                    <span class="brand-name">Suna Groceries & Fruits</span>
+                </a>
+            </div>
+            <nav class="nav-links" id="navLinks" role="navigation" aria-label="Main Navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="fruits.html">Fruits</a></li>
+                    <li><a href="vegetables.html">Vegetables</a></li>
+                    <li><a href="groceries.html">Groceries</a></li>
+                    <li><a href="offers.html">Offers</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="delivery.html">Delivery</a></li>
+                </ul>
+            </nav>
+            <div class="nav-icons">
+                <button class="icon-btn search-toggle" id="searchToggle" aria-label="Search products"><i class="fas fa-search"></i></button>
+                <a href="wishlist.html" class="icon-btn" aria-label="Wishlist"><i class="fas fa-heart"></i><span class="badge" id="wishlistBadge">0</span></a>
+                <a href="cart.html" class="icon-btn" aria-label="Shopping Cart"><i class="fas fa-shopping-cart"></i><span class="badge" id="cartBadge">3</span></a>
+                <a href="account.html" class="icon-btn" aria-label="Customer Account"><i class="fas fa-user-circle"></i></a>
+                <a href="order-tracking.html" class="icon-btn" aria-label="Order Tracking"><i class="fas fa-truck"></i></a>
+                <button class="hamburger" id="hamburgerBtn" aria-label="Toggle Navigation Menu" aria-expanded="false">
+                    <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+                </button>
+            </div>
+        </div>
+        <div class="mobile-menu" id="mobileMenu" role="navigation" aria-label="Mobile Navigation">
+            <div class="mobile-menu-inner">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="fruits.html">Fruits</a></li>
+                    <li><a href="vegetables.html">Vegetables</a></li>
+                    <li><a href="groceries.html">Groceries</a></li>
+                    <li><a href="offers.html">Offers</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="delivery.html">Delivery</a></li>
+                    <li class="mobile-divider"></li>
+                    <li><a href="wishlist.html"><i class="fas fa-heart"></i> Wishlist</a></li>
+                    <li><a href="cart.html"><i class="fas fa-shopping-cart"></i> Cart</a></li>
+                    <li><a href="account.html"><i class="fas fa-user"></i> Account</a></li>
+                    <li><a href="order-tracking.html"><i class="fas fa-truck"></i> Track Order</a></li>
+                    <li><a href="login.html"><i class="fas fa-sign-in-alt"></i> Login</a></li>
+                    <li><a href="register.html"><i class="fas fa-user-plus"></i> Register</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="search-overlay" id="searchOverlay">
+            <button class="search-close" id="searchClose" aria-label="Close Search"><i class="fas fa-times"></i></button>
+            <div class="search-container">
+                <form action="shop.html" method="GET" role="search">
+                    <input type="text" placeholder="Search for products..." aria-label="Search products" id="searchInput">
+                    <button type="submit" aria-label="Submit search"><i class="fas fa-search"></i></button>
+                </form>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-header" style="background-image: linear-gradient(135deg, #2E7D32 0%, #43A047 100%);">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span class="separator"><i class="fas fa-chevron-right"></i></span>
+                <a href="account.html">Account</a>
+                <span class="separator"><i class="fas fa-chevron-right"></i></span>
+                <span class="current">Order History</span>
+            </div>
+            <h1 class="page-title">Order History</h1>
+            <p class="page-description">View all your past orders and their details</p>
+        </div>
+    </section>
+
+    <section class="section" aria-label="Orders">
+        <div class="container">
+            <div class="orders-container">
+                <div class="orders-filters">
+                    <div class="filter-group">
+                        <label for="orderStatusFilter">Status:</label>
+                        <select id="orderStatusFilter">
+                            <option value="all">All Orders</option>
+                            <option value="pending">Pending</option>
+                            <option value="processing">Processing</option>
+                            <option value="shipped">Shipped</option>
+                            <option value="delivered">Delivered</option>
+                            <option value="cancelled">Cancelled</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="orderDateFilter">Date:</label>
+                        <select id="orderDateFilter">
+                            <option value="all">All Time</option>
+                            <option value="30">Last 30 Days</option>
+                            <option value="90">Last 90 Days</option>
+                            <option value="365">Last Year</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <input type="text" placeholder="Search order #" id="orderSearch">
+                        <button class="btn btn-primary btn-sm"><i class="fas fa-search"></i></button>
+                    </div>
+                </div>
+
+                <div class="orders-list">
+                    <div class="order-card">
+                        <div class="order-header">
+                            <div class="order-info">
+                                <span class="order-number">#ORD-2024-001</span>
+                                <span class="order-date">December 15, 2024</span>
+                                <span class="order-status delivered">Delivered</span>
+                            </div>
+                            <div class="order-total">KSh 4,250</div>
+                        </div>
+                        <div class="order-items">
+                            <div class="order-item">
+                                <span>Fresh Bananas x 2</span>
+                                <span>KSh 500</span>
+                            </div>
+                            <div class="order-item">
+                                <span>Maize Flour x 1</span>
+                                <span>KSh 320</span>
+                            </div>
+                            <div class="order-item">
+                                <span>Fresh Milk x 3</span>
+                                <span>KSh 405</span>
+                            </div>
+                        </div>
+                        <div class="order-footer">
+                            <a href="order-tracking.html" class="btn btn-sm btn-primary">Track Order</a>
+                            <button class="btn btn-sm btn-secondary">View Details</button>
+                            <button class="btn btn-sm btn-secondary">Reorder</button>
+                        </div>
+                    </div>
+
+                    <div class="order-card">
+                        <div class="order-header">
+                            <div class="order-info">
+                                <span class="order-number">#ORD-2024-002</span>
+                                <span class="order-date">December 10, 2024</span>
+                                <span class="order-status processing">Processing</span>
+                            </div>
+                            <div class="order-total">KSh 3,180</div>
+                        </div>
+                        <div class="order-items">
+                            <div class="order-item">
+                                <span>Fresh Tomatoes x 1</span>
+                                <span>KSh 120</span>
+                            </div>
+                            <div class="order-item">
+                                <span>Premium Rice x 1</span>
+                                <span>KSh 450</span>
+                            </div>
+                            <div class="order-item">
+                                <span>Fresh Juice x 2</span>
+                                <span>KSh 360</span>
+                            </div>
+                        </div>
+                        <div class="order-footer">
+                            <a href="order-tracking.html" class="btn btn-sm btn-primary">Track Order</a>
+                            <button class="btn btn-sm btn-secondary">View Details</button>
+                            <button class="btn btn-sm btn-secondary">Reorder</button>
+                        </div>
+                    </div>
+
+                    <div class="order-card">
+                        <div class="order-header">
+                            <div class="order-info">
+                                <span class="order-number">#ORD-2024-003</span>
+                                <span class="order-date">December 5, 2024</span>
+                                <span class="order-status shipped">Shipped</span>
+                            </div>
+                            <div class="order-total">KSh 6,450</div>
+                        </div>
+                        <div class="order-items">
+                            <div class="order-item">
+                                <span>Fresh Red Apples x 2</span>
+                                <span>KSh 800</span>
+                            </div>
+                            <div class="order-item">
+                                <span>Fresh Cabbage x 1</span>
+                                <span>KSh 170</span>
+                            </div>
+                            <div class="order-item">
+                                <span>Cooking Oil x 3</span>
+                                <span>KSh 450</span>
+                            </div>
+                        </div>
+                        <div class="order-footer">
+                            <a href="order-tracking.html" class="btn btn-sm btn-primary">Track Order</a>
+                            <button class="btn btn-sm btn-secondary">View Details</button>
+                            <button class="btn btn-sm btn-secondary">Reorder</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pagination">
+                    <button class="page-btn prev" disabled><i class="fas fa-chevron-left"></i></button>
+                    <button class="page-btn active">1</button>
+                    <button class="page-btn">2</button>
+                    <button class="page-btn">3</button>
+                    <span class="page-dots">...</span>
+                    <button class="page-btn">5</button>
+                    <button class="page-btn next"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo-wrapper">
+                        <div class="footer-logo"><img src="images/logo.png" alt="Suna Groceries & Fruits" loading="lazy"></div>
+                        <span class="footer-brand">Suna Groceries & Fruits</span>
+                    </div>
+                    <p class="footer-about">Your trusted neighborhood grocery store in Suna, Migori Town.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="delivery.html">Delivery Information</a></li>
+                        <li><a href="offers.html">Special Offers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="fruits.html">Fresh Fruits</a></li>
+                        <li><a href="vegetables.html">Vegetables</a></li>
+                        <li><a href="groceries.html">Groceries</a></li>
+                        <li><a href="cereals.html">Cereals & Grains</a></li>
+                        <li><a href="beverages.html">Beverages</a></li>
+                        <li><a href="shop.html">All Products</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Customer Service</h3>
+                    <ul>
+                        <li><a href="account.html">My Account</a></li>
+                        <li><a href="orders.html">Order History</a></li>
+                        <li><a href="order-tracking.html">Track Order</a></li>
+                        <li><a href="wishlist.html">Wishlist</a></li>
+                        <li><a href="cart.html">Shopping Cart</a></li>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Information</h3>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> Suna, Migori Town, Migori County, Kenya</li>
+                        <li><i class="fas fa-phone"></i> +254 712 345 678</li>
+                        <li><i class="fas fa-envelope"></i> info@sunagroceries.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Sat: 7:00 AM - 9:00 PM<br>Sun: 8:00 AM - 6:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <p>&copy; 2026 Suna Groceries & Fruits. All rights reserved. | <a href="privacy-policy.html">Privacy Policy</a> | <a href="terms.html">Terms of Service</a></p>
+                </div>
+                <div class="footer-location">
+                    <p><i class="fas fa-map-pin"></i> Serving Migori County and beyond</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#" class="floating-whatsapp" id="floatingWhatsApp" aria-label="Contact us on WhatsApp" target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-tooltip">Chat with us</span>
+    </a>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <div class="toast-notification" id="toastNotification" role="alert">
+        <div class="toast-icon"><i class="fas fa-check-circle"></i></div>
+        <div class="toast-message" id="toastMessage">Order reordered successfully!</div>
+        <button class="toast-close" id="toastClose" aria-label="Close notification"><i class="fas fa-times"></i></button>
+    </div>
+
+    <div class="cart-indicator" id="cartIndicator">
+        <a href="cart.html">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="cart-count" id="cartCount">3</span>
+        </a>
+    </div>
+
+    <script src="js/script.js" defer></script>
+</body>
+</html>
